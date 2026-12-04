@@ -1,0 +1,326 @@
+{
+  "slug": "venice",
+  "name": "Venise",
+  "country": "Italie",
+  "country_code": "IT",
+  "image": "/assets/guides/venice-cover.webp",
+  "hero_image": "/assets/guides/venice-hero.webp",
+  "description": "Cité lagunaire de canaux, palais gothiques, gondoles, places et art vénitien.",
+  "reading_time": 25,
+  "featured": false,
+  "featured_title": "Venise : canaux et palais en 3 jours",
+  "featured_subtitle": "Trois jours entre la place Saint-Marc, le palais des Doges, les canaux, les îles de la lagune et les quartiers vivants.",
+  "tags": [
+    "Train",
+    "Lagune",
+    "Art"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 10 à 12 h"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 1 100 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "Trains de nuit via l’Italie"
+    }
+  ],
+  "introduction": "Venise se découvre à pied et en vaporetto, entre canaux, palais gothiques, places, églises et îles de la lagune. Ancienne république maritime, la ville mêle héritage vénitien, art de la Renaissance et vie contemporaine dans un centre unique au monde. En trois jours, vous pouvez visiter la place Saint-Marc, le palais des Doges, les canaux, les îles de Murano et Burano, et les quartiers vivants comme Cannaregio ou Dorsoduro. L’arrivée à la gare de Venezia Santa Lucia place directement les visiteurs au cœur de la ville.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Place Saint-Marc",
+        "description": "Place emblématique de Venise, avec la basilique Saint-Marc, le campanile et les palais historiques."
+      },
+      {
+        "name": "Palais des Doges",
+        "description": "Palais gothique majeur, ancien siège du pouvoir vénitien, avec salles, cours et pont des Soupirs."
+      },
+      {
+        "name": "Basilique Saint-Marc",
+        "description": "Basilique byzantine emblématique, avec mosaïques, coupoles et trésor."
+      },
+      {
+        "name": "Rialto",
+        "description": "Quartier historique autour du pont du Rialto, avec marchés, boutiques et vues sur le Grand Canal."
+      },
+      {
+        "name": "Murano et Burano",
+        "description": "Îles de la lagune connues pour le verre de Murano et les maisons colorées de Burano."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Balade en gondole",
+        "description": "Découvrir les canaux et les palais depuis une gondole, selon les conditions et les tarifs."
+      },
+      {
+        "name": "Vaporetto sur le Grand Canal",
+        "description": "Prendre un vaporetto pour observer les palais, les ponts et les quartiers depuis l’eau."
+      },
+      {
+        "name": "Visite des îles de la lagune",
+        "description": "Rejoindre Murano, Burano ou Torcello pour découvrir les îles et leurs traditions."
+      },
+      {
+        "name": "Aperitivo vénitien",
+        "description": "Prendre un spritz ou un verre de vin dans un bacaro, taverne traditionnelle vénitienne."
+      },
+      {
+        "name": "Soirée dans un quartier vivant",
+        "description": "Découvrir Cannaregio, Dorsoduro ou Castello pour une ambiance plus locale et moins touristique."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre historique se visite principalement à pied, entre les ruelles, les places et les ponts."
+      },
+      {
+        "name": "Vaporetto",
+        "description": "Réseau de bateaux publics pour rejoindre les îles, les quartiers éloignés ou traverser le Grand Canal."
+      },
+      {
+        "name": "Gondole",
+        "description": "Option touristique emblématique pour découvrir les canaux et les palais depuis l’eau."
+      },
+      {
+        "name": "Pass transport",
+        "description": "Titre valable pour plusieurs trajets en vaporetto, pratique pour les séjours de plusieurs jours."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Place Saint-Marc, palais des Doges et Rialto",
+      "description": "Une première journée au cœur de Venise, entre les monuments majeurs, les canaux et les quartiers historiques.",
+      "steps": [
+        {
+          "time": "09:00",
+          "title": "Arrivée à Venezia Santa Lucia",
+          "description": "Rejoignez votre hébergement ou le centre à pied ou en vaporetto selon votre hébergement. La gare est au cœur de la ville.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Place Saint-Marc",
+          "description": "Commencez par la place Saint-Marc, avec la basilique, le campanile et les palais historiques.",
+          "type": "leisure"
+        },
+        {
+          "time": "10:30",
+          "title": "Basilique Saint-Marc",
+          "description": "Visitez la basilique byzantine et ses mosaïques. Réservez si possible pour éviter les files.",
+          "type": "visit"
+        },
+        {
+          "time": "11:30",
+          "title": "Palais des Doges",
+          "description": "Visitez le palais des Doges, ses salles, sa cour et le pont des Soupirs. Réservez à l’avance.",
+          "type": "visit"
+        },
+        {
+          "time": "13:30",
+          "title": "Déjeuner près de Saint-Marc",
+          "description": "Faites une pause dans une adresse de quartier ou près de Saint-Marc.",
+          "type": "food"
+        },
+        {
+          "time": "15:00",
+          "title": "Rialto",
+          "description": "Rejoignez Rialto pour le pont, les marchés et les vues sur le Grand Canal.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:00",
+          "title": "Vaporetto sur le Grand Canal",
+          "description": "Prenez un vaporetto pour observer les palais, les ponts et les quartiers depuis l’eau.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Aperitivo et dîner",
+          "description": "Terminez par un aperitivo dans un bacaro puis un dîner vénitien.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Îles de la lagune : Murano et Burano",
+      "description": "Une journée consacrée aux îles de la lagune, entre verre, couleurs et traditions.",
+      "steps": [
+        {
+          "time": "09:00",
+          "title": "Départ vers Murano",
+          "description": "Prenez un vaporetto vers Murano depuis Fondamente Nove ou San Zaccaria selon votre itinéraire.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Murano",
+          "description": "Découvrez les ateliers de verre, les musées et les boutiques de Murano.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner à Murano",
+          "description": "Faites une pause dans une adresse de quartier ou près des ateliers.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Burano",
+          "description": "Rejoignez Burano pour ses maisons colorées, ses canaux et ses traditions de dentelle.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Torcello",
+          "description": "Si vous avez le temps, rejoignez Torcello pour ses vestiges et son ambiance plus calme.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers Venise",
+          "description": "Revenez vers Venise pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner à Cannaregio",
+          "description": "Terminez à Cannaregio pour une ambiance plus locale et moins touristique.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Dorsoduro, Accademia et quartiers vivants",
+      "description": "Une dernière journée plus souple entre art, quartiers vivants et panoramas.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Gallerie dell’Accademia",
+          "description": "Visitez les Gallerie dell’Accademia pour les collections de peinture vénitienne.",
+          "type": "visit"
+        },
+        {
+          "time": "11:30",
+          "title": "Dorsoduro",
+          "description": "Parcourez Dorsoduro, entre palais, églises, ateliers et cafés.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner à Dorsoduro",
+          "description": "Faites une pause dans une adresse de quartier ou près de l’Accademia.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Peggy Guggenheim Collection",
+          "description": "Visitez la Peggy Guggenheim Collection pour l’art moderne et contemporain.",
+          "type": "visit"
+        },
+        {
+          "time": "16:00",
+          "title": "Zattere et Giudecca",
+          "description": "Marchez le long des Zattere ou rejoignez Giudecca pour une vue différente sur la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner vénitien",
+          "description": "Terminez par une adresse vénitienne traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et le début de l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent brumeux, mais les canaux et les palais rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-ship",
+      "content": "Venise se découvre principalement à pied. Le vaporetto est indispensable pour les îles et les quartiers éloignés. Un pass transport pour plusieurs jours est souvent le plus pratique."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le palais des Doges et la basilique Saint-Marc à l’avance. Les croisières et les visites guidées doivent aussi être réservées selon la période."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "La place Saint-Marc, le palais des Doges, la basilique Saint-Marc, Rialto, Murano, Burano, un vaporetto sur le Grand Canal et un aperitivo dans un bacaro."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>San Marco</strong> concentre les monuments majeurs et les rues commerçantes. <strong>Rialto</strong> est le quartier historique du commerce. <strong>Cannaregio</strong> et <strong>Dorsoduro</strong> sont plus résidentiels et vivants. <strong>Castello</strong> et <strong>Giudecca</strong> offrent une ambiance plus calme et locale.</p>"
+    },
+    {
+      "id": "lagune",
+      "title": "Lagune et îles",
+      "icon": "fa-water",
+      "content": "<p>La lagune de Venise comprend plusieurs îles, dont Murano, Burano et Torcello. Chaque île a son identité : le verre à Murano, les couleurs et la dentelle à Burano, les vestiges et la tranquillité à Torcello. Les vaporetti relient les îles au centre historique.</p>"
+    },
+    {
+      "id": "art",
+      "title": "Art vénitien",
+      "icon": "fa-palette",
+      "content": "<p>Venise est une capitale de l’art, avec les Gallerie dell’Accademia, la Peggy Guggenheim Collection, les églises et les palais. Les collections de peinture vénitienne, les œuvres de la Renaissance et l’art moderne composent un patrimoine unique.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Place Saint-Marc",
+      "description": "Place emblématique de Venise, avec la basilique, le campanile et les palais historiques.",
+      "type": "plaza",
+      "km_from_paris": 1100,
+      "lat": 45.434,
+      "lon": 12.3388,
+      "best_side": "morning"
+    },
+    {
+      "name": "Rialto",
+      "description": "Pont historique sur le Grand Canal, avec marchés, boutiques et vues sur les palais.",
+      "type": "bridge",
+      "km_from_paris": 1100,
+      "lat": 45.438,
+      "lon": 12.3358,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Burano",
+      "description": "Île de la lagune avec maisons colorées, canaux et traditions de dentelle.",
+      "type": "island",
+      "km_from_paris": 1100,
+      "lat": 45.4846,
+      "lon": 12.4174,
+      "best_side": "morning"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "slug": "montpellier",
+  "name": "Montpellier",
+  "country": "France",
+  "country_code": "FR",
+  "image": "/assets/guides/montpellier-cover.webp",
+  "hero_image": "/assets/guides/montpellier-hero.webp",
+  "description": "Ville du Sud de la France, entre ruelles médiévales, place de la Comédie, jardins, plages et culture méditerranéenne.",
+  "reading_time": 20,
+  "featured": false,
+  "featured_title": "Montpellier : Méditerranée et culture en 2 jours",
+  "featured_subtitle": "Un week-end entre la place de la Comédie, le Musée Fabre, le Jardin des plantes, les quartiers historiques et la gastronomie du Sud.",
+  "tags": [
+    "Train",
+    "Méditerranée",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 3 h 10"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 750 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "TGV"
+    }
+  ],
+  "introduction": "Montpellier se découvre à pied, entre la place de la Comédie, les ruelles médiévales, les jardins, les musées et les quartiers vivants. Capitale de l’Occitanie, la ville mêle héritage méridional, architecture contemporaine, culture étudiante et vie méditerranéenne dans un centre compact et très lumineux. En deux jours, vous pouvez visiter le Musée Fabre, flâner dans le Jardin des plantes, découvrir les quartiers historiques et goûter la gastronomie du Sud. L’arrivée à la gare de Montpellier-Saint-Roch place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Place de la Comédie",
+        "description": "Grande place centrale avec l’opéra, les cafés et les rues commerçantes."
+      },
+      {
+        "name": "Musée Fabre",
+        "description": "Musée des Beaux-Arts avec collections de peintures, sculptures et arts anciens et modernes."
+      },
+      {
+        "name": "Jardin des plantes",
+        "description": "Ancien jardin botanique avec serres, collections végétales et allées ombragées."
+      },
+      {
+        "name": "Écusson",
+        "description": "Quartier médiéval aux ruelles étroites, places, boutiques et cafés."
+      },
+      {
+        "name": "Promenade du Peyrou",
+        "description": "Jardin en hauteur avec château d’eau, allées ombragées et vues sur la ville."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Goûter la gastronomie du Sud",
+        "description": "Déguster produits méditerranéens, vins du Languedoc ou spécialités locales selon la saison."
+      },
+      {
+        "name": "Balade dans l’Écusson",
+        "description": "Se perdre dans les ruelles médiévales, les places et les quartiers vivants."
+      },
+      {
+        "name": "Visite du Musée Fabre",
+        "description": "Découvrir les collections d’art anciennes et modernes dans un cadre historique."
+      },
+      {
+        "name": "Soirée dans un bar à vins",
+        "description": "Terminer la journée dans un bar à vins ou un restaurant du Sud."
+      },
+      {
+        "name": "Voir Montpellier depuis le Peyrou",
+        "description": "Profiter des allées et des points de vue du jardin pour une pause au vert."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les quartiers historiques, les jardins et les musées."
+      },
+      {
+        "name": "Tram",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Vélo",
+        "description": "Montpellier est cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de tram pour les trajets vers les quartiers périphériques."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Comédie, Écusson et Peyrou",
+      "description": "Une première journée au cœur de Montpellier, entre la place de la Comédie, les ruelles médiévales et les jardins.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à la gare de Montpellier-Saint-Roch",
+          "description": "Rejoignez le centre historique à pied ou en tram selon votre hébergement. La gare est proche de la place de la Comédie.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Place de la Comédie",
+          "description": "Commencez par la place de la Comédie, avec l’opéra et les cafés.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Écusson",
+          "description": "Parcourez les ruelles médiévales, les places et les quartiers vivants du centre.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans l’Écusson",
+          "description": "Faites une pause dans une adresse de quartier ou près de l’Écusson.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Musée Fabre",
+          "description": "Visitez le musée pour les collections d’art anciennes et modernes. Fermé le lundi.",
+          "type": "visit"
+        },
+        {
+          "time": "16:30",
+          "title": "Promenade du Peyrou",
+          "description": "Montez au Peyrou pour les jardins, le château d’eau et les vues sur la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:30",
+          "title": "Bar à vins ou dîner",
+          "description": "Terminez par un bar à vins ou un dîner du Sud.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Jardin des plantes, quartiers et mer",
+      "description": "Une seconde journée entre le jardin botanique, les quartiers vivants et la mer.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Jardin des plantes",
+          "description": "Commencez par le jardin botanique, avec ses serres et ses collections végétales. Fermé le lundi.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Quartier des Beaux-Arts",
+          "description": "Flânez dans les rues du quartier des Beaux-Arts, entre cafés et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse de quartier ou près du centre.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Tram vers la mer",
+          "description": "Prenez le tram vers la mer pour une promenade sur le front de mer ou une pause à la plage.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dernier dîner du Sud",
+          "description": "Terminez par une adresse de cuisine du Sud.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est doux et lumineux, avec moins de foule, mais certains musées ont des horaires réduits."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Montpellier se découvre principalement à pied. Le tram est pratique pour les trajets entre quartiers et vers les zones plus éloignées. Montpellier est aussi cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le Musée Fabre et les visites guidées à l’avance. Les musées comme le Musée Fabre sont fermés le lundi."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "La place de la Comédie, le Musée Fabre, le Jardin des plantes, l’Écusson, le Peyrou et une adresse de cuisine du Sud."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les ruelles médiévales, les places et les rues commerçantes. <strong>L’Écusson</strong> est le quartier le plus vivant, avec cafés et boutiques. <strong>Le Peyrou</strong> est résidentiel et verdoyant. <strong>Les Beaux-Arts</strong> et <strong>Antigone</strong> offrent une ambiance plus contemporaine et étudiante.</p>"
+    },
+    {
+      "id": "mediterranee",
+      "title": "Méditerranée et culture",
+      "icon": "fa-water",
+      "content": "<p>Montpellier est une ville méditerranéenne. La place de la Comédie, le Musée Fabre, le Jardin des plantes et les quartiers historiques constituent les repères majeurs. Les vins du Languedoc et les produits du Sud complètent cette immersion dans la culture méditerranéenne.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie du Sud",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine du Sud est marquée par les produits méditerranéens : olives, tomates, herbes, vins du Languedoc et produits de la mer. Les marchés et les petites adresses de quartier sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Place de la Comédie",
+      "description": "Grande place centrale avec l’opéra, les cafés et les rues commerçantes.",
+      "type": "plaza",
+      "km_from_paris": 750,
+      "lat": 43.6095,
+      "lon": 3.8797,
+      "best_side": "morning"
+    },
+    {
+      "name": "Musée Fabre",
+      "description": "Musée des Beaux-Arts avec collections de peintures, sculptures et arts anciens et modernes.",
+      "type": "museum",
+      "km_from_paris": 750,
+      "lat": 43.6083,
+      "lon": 3.8839,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Promenade du Peyrou",
+      "description": "Jardin en hauteur avec château d’eau, allées ombragées et vues sur la ville.",
+      "type": "park",
+      "km_from_paris": 750,
+      "lat": 43.6086,
+      "lon": 3.8733,
+      "best_side": "sunset"
+    }
+  ]
+}

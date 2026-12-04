@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "built_at": "2026-10-14T15:55:33.510925",
+  "built_at": "2026-12-04T10:23:43.008377",
   "guides": [
     {
       "slug": "berlin",
@@ -10,10 +10,31 @@
       "featured": false
     },
     {
+      "slug": "munich",
+      "name": "Munich",
+      "country": "Allemagne",
+      "path": "Allemagne\\munich.json",
+      "featured": false
+    },
+    {
+      "slug": "vienna",
+      "name": "Vienne",
+      "country": "Autriche",
+      "path": "Autriche\\Vienne.json",
+      "featured": false
+    },
+    {
       "slug": "bruxelles",
       "name": "Bruxelles",
       "country": "Belgique",
       "path": "Belgique\\bruxelles.json",
+      "featured": false
+    },
+    {
+      "slug": "copenhagen",
+      "name": "Copenhague",
+      "country": "Danemark",
+      "path": "Danemark\\copenhague.json",
       "featured": false
     },
     {
@@ -45,6 +66,20 @@
       "featured": false
     },
     {
+      "slug": "bordeaux",
+      "name": "Bordeaux",
+      "country": "France",
+      "path": "France\\Bordeaux.json",
+      "featured": false
+    },
+    {
+      "slug": "lille",
+      "name": "Lille",
+      "country": "France",
+      "path": "France\\lille.json",
+      "featured": false
+    },
+    {
       "slug": "lyon",
       "name": "Lyon",
       "country": "France",
@@ -59,6 +94,27 @@
       "featured": false
     },
     {
+      "slug": "montpellier",
+      "name": "Montpellier",
+      "country": "France",
+      "path": "France\\montpellier.json",
+      "featured": false
+    },
+    {
+      "slug": "nantes",
+      "name": "Nantes",
+      "country": "France",
+      "path": "France\\nantes.json",
+      "featured": false
+    },
+    {
+      "slug": "nice",
+      "name": "Nice",
+      "country": "France",
+      "path": "France\\Nice.json",
+      "featured": false
+    },
+    {
       "slug": "paris",
       "name": "Paris",
       "country": "France",
@@ -66,10 +122,52 @@
       "featured": false
     },
     {
+      "slug": "rennes",
+      "name": "Rennes",
+      "country": "France",
+      "path": "France\\rennes.json",
+      "featured": false
+    },
+    {
+      "slug": "strasbourg",
+      "name": "Strasbourg",
+      "country": "France",
+      "path": "France\\Strasbourg.json",
+      "featured": false
+    },
+    {
+      "slug": "toulouse",
+      "name": "Toulouse",
+      "country": "France",
+      "path": "France\\toulouse.json",
+      "featured": false
+    },
+    {
+      "slug": "budapest",
+      "name": "Budapest",
+      "country": "Hongrie",
+      "path": "Hongrie\\budapest.json",
+      "featured": false
+    },
+    {
+      "slug": "dublin",
+      "name": "Dublin",
+      "country": "Irlande",
+      "path": "Irlande\\Dublin.json",
+      "featured": false
+    },
+    {
       "slug": "milan",
       "name": "Milan",
       "country": "Italie",
       "path": "Italie\\milan.json",
+      "featured": false
+    },
+    {
+      "slug": "naples",
+      "name": "Naples",
+      "country": "Italie",
+      "path": "Italie\\Naples.json",
       "featured": false
     },
     {
@@ -87,10 +185,24 @@
       "featured": true
     },
     {
+      "slug": "venice",
+      "name": "Venise",
+      "country": "Italie",
+      "path": "Italie\\Venise.json",
+      "featured": false
+    },
+    {
       "slug": "amsterdam",
       "name": "Amsterdam",
       "country": "Pays-Bas",
       "path": "Pays-Bas\\amsterdam.json",
+      "featured": false
+    },
+    {
+      "slug": "krakow",
+      "name": "Cracovie",
+      "country": "Pologne",
+      "path": "Pologne\\cracovie.json",
       "featured": false
     },
     {
@@ -108,6 +220,13 @@
       "featured": false
     },
     {
+      "slug": "london",
+      "name": "Londres",
+      "country": "Royaume-Uni",
+      "path": "Royaume-Uni\\Londres.json",
+      "featured": false
+    },
+    {
       "slug": "edinburgh",
       "name": "Édimbourg",
       "country": "Royaume-Uni",
@@ -119,6 +238,13 @@
       "name": "Prague",
       "country": "République Tchèque",
       "path": "République Tchèque\\Prague.json",
+      "featured": false
+    },
+    {
+      "slug": "zurich",
+      "name": "Zurich",
+      "country": "Suisse",
+      "path": "Suisse\\zurich.json",
       "featured": false
     }
   ]

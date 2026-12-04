@@ -1,0 +1,277 @@
+{
+  "slug": "nice",
+  "name": "Nice",
+  "country": "France",
+  "country_code": "FR",
+  "image": "/assets/guides/nice-cover.webp",
+  "hero_image": "/assets/guides/nice-hero.webp",
+  "description": "Capitale de la Côte d’Azur, entre mer Méditerranée, vieille ville, collines, marchés et gastronomie niçoise.",
+  "reading_time": 20,
+  "featured": false,
+  "featured_title": "Nice : mer et collines en 2 jours",
+  "featured_subtitle": "Un week-end entre la Promenade des Anglais, le Vieux-Nice, la colline du Château, les musées et la gastronomie niçoise.",
+  "tags": [
+    "Train",
+    "Mer",
+    "Gastronomie"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 5 h 30"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 930 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "TGV"
+    }
+  ],
+  "introduction": "Nice se découvre entre mer et collines, avec la Promenade des Anglais, le Vieux-Nice, la colline du Château, les musées et les quartiers vivants. Capitale de la Côte d’Azur, la ville mêle héritage niçois, influences méditerranéennes et art moderne dans un centre compact et très lumineux. En deux jours, vous pouvez parcourir la Promenade des Anglais, flâner dans le Vieux-Nice, monter à la colline du Château, visiter les musées et goûter la gastronomie niçoise. L’arrivée à la gare de Nice-Ville place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Promenade des Anglais",
+        "description": "Grande promenade au bord de la mer, avec palmiers, plages et vues sur la baie des Anges."
+      },
+      {
+        "name": "Vieux-Nice",
+        "description": "Quartier historique aux ruelles étroites, maisons colorées, marchés et églises baroques."
+      },
+      {
+        "name": "Colline du Château",
+        "description": "Parc sur une hauteur avec cascade, jardins, vestiges archéologiques et panorama sur la baie."
+      },
+      {
+        "name": "Musée Matisse",
+        "description": "Musée consacré à Henri Matisse, avec collections de peintures, dessins et sculptures."
+      },
+      {
+        "name": "Musée National Marc Chagall",
+        "description": "Musée dédié à Marc Chagall, avec œuvres majeures et cycle biblique."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Marché du cours Saleya",
+        "description": "Découvrir les étals de fleurs, fruits, légumes et spécialités niçoises le matin."
+      },
+      {
+        "name": "Goûter la cuisine niçoise",
+        "description": "Déguster socca, pan bagnat, salade niçoise ou tourte de blettes selon la saison."
+      },
+      {
+        "name": "Monter à la colline du Château",
+        "description": "Prendre de la hauteur pour un panorama sur la baie des Anges, le port et les toits de Nice."
+      },
+      {
+        "name": "Se promener sur la Promenade des Anglais",
+        "description": "Marcher le long de la mer, entre palmiers, plages et vues sur la Méditerranée."
+      },
+      {
+        "name": "Découvrir Cimiez",
+        "description": "Explorer le quartier de Cimiez, avec ses jardins, ses musées et ses vestiges romains."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre la Promenade, le Vieux-Nice et les collines."
+      },
+      {
+        "name": "Tram",
+        "description": "Réseau moderne et efficace pour rejoindre la gare, l’aéroport ou les quartiers périphériques."
+      },
+      {
+        "name": "Vélo",
+        "description": "Nice est cyclable, avec des pistes le long de la Promenade et des quartiers plats."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de tram pour les trajets vers les collines, Cimiez ou les villages voisins."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Vieux-Nice, colline du Château et Promenade",
+      "description": "Une première journée au cœur de Nice, entre le Vieux-Nice, les panoramas et la mer.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à la gare de Nice-Ville",
+          "description": "Rejoignez le centre historique à pied ou en tram selon votre hébergement. La gare est proche du centre.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Marché du cours Saleya",
+          "description": "Commencez par le marché du cours Saleya, surtout vivant le matin, pour découvrir les produits et les fleurs.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Vieux-Nice",
+          "description": "Parcourez les ruelles du Vieux-Nice, entre maisons colorées, églises baroques et petites places.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans le Vieux-Nice",
+          "description": "Faites une pause dans une adresse niçoise pour goûter socca, pan bagnat ou salade niçoise.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Colline du Château",
+          "description": "Montez à la colline du Château pour les jardins, la cascade et le panorama sur la baie des Anges.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Promenade des Anglais",
+          "description": "Descendez vers la Promenade des Anglais pour une marche le long de la mer.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Coucher de soleil sur la Promenade",
+          "description": "Profitez de la lumière du soir sur la baie et les palmiers.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner dans le Vieux-Nice",
+          "description": "Terminez dans le Vieux-Nice par un dîner niçois ou une adresse de quartier.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Cimiez, musées et port",
+      "description": "Une seconde journée entre collines, musées, port et gastronomie niçoise.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Cimiez",
+          "description": "Rejoignez Cimiez pour ses jardins, ses musées et ses vestiges romains.",
+          "type": "leisure"
+        },
+        {
+          "time": "10:30",
+          "title": "Musée Matisse",
+          "description": "Visitez le musée Matisse pour ses collections de peintures, dessins et sculptures.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner à Cimiez",
+          "description": "Faites une pause dans une adresse de quartier ou près des jardins de Cimiez.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Musée National Marc Chagall",
+          "description": "Visitez le musée Chagall pour ses œuvres majeures et son cycle biblique.",
+          "type": "visit"
+        },
+        {
+          "time": "16:00",
+          "title": "Port de Nice",
+          "description": "Rejoignez le port pour une promenade le long des quais et des bateaux.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:30",
+          "title": "Retour vers le Vieux-Nice",
+          "description": "Revenez vers le Vieux-Nice pour une dernière promenade ou un verre en terrasse.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner niçois",
+          "description": "Terminez par une adresse niçoise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est doux et lumineux, avec moins de foule, mais certains musées ont des horaires réduits."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Le centre historique se visite principalement à pied. Le tram est pratique pour rejoindre la gare, l’aéroport ou les quartiers périphériques. Nice est aussi cyclable, avec des pistes le long de la Promenade."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Les musées comme Matisse ou Chagall peuvent nécessiter une réservation selon la période. Les croisières et les visites guidées doivent aussi être réservées à l’avance."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "La Promenade des Anglais, le Vieux-Nice, la colline du Château, le marché du cours Saleya, les musées Matisse et Chagall, et un dîner niçois."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le Vieux-Nice</strong> concentre les ruelles, les marchés et les églises baroques. <strong>La Promenade des Anglais</strong> offre une ambiance balnéaire le long de la mer. <strong>Cimiez</strong> est résidentiel, avec jardins et musées. <strong>Le port</strong> et <strong>Libération</strong> offrent une ambiance plus locale et vivante.</p>"
+    },
+    {
+      "id": "mer",
+      "title": "Mer et collines",
+      "icon": "fa-water",
+      "content": "<p>Nice se découvre entre mer et collines. La Promenade des Anglais et la baie des Anges constituent les repères majeurs, tandis que la colline du Château et Cimiez offrent des panoramas sur la ville et la Méditerranée.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie niçoise",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine niçoise est marquée par les produits méditerranéens : olives, tomates, anchois, herbes et huile d’olive. Goûtez socca, pan bagnat, salade niçoise ou tourte de blettes selon la saison. Les marchés et les petites adresses de quartier sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Promenade des Anglais",
+      "description": "Grande promenade au bord de la mer, avec palmiers, plages et vues sur la baie des Anges.",
+      "type": "waterfront",
+      "km_from_paris": 930,
+      "lat": 43.695,
+      "lon": 7.265,
+      "best_side": "sunset"
+    },
+    {
+      "name": "Colline du Château",
+      "description": "Parc sur une hauteur avec cascade, jardins et panorama sur la baie des Anges.",
+      "type": "park",
+      "km_from_paris": 930,
+      "lat": 43.6956,
+      "lon": 7.2775,
+      "best_side": "morning"
+    },
+    {
+      "name": "Vieux-Nice",
+      "description": "Quartier historique aux ruelles étroites, maisons colorées et églises baroques.",
+      "type": "neighborhood",
+      "km_from_paris": 930,
+      "lat": 43.6958,
+      "lon": 7.2728,
+      "best_side": "afternoon"
+    }
+  ]
+}

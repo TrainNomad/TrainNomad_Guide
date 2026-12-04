@@ -1,0 +1,320 @@
+{
+  "slug": "naples",
+  "name": "Naples",
+  "country": "Italie",
+  "country_code": "IT",
+  "image": "/assets/guides/naples-cover.webp",
+  "hero_image": "/assets/guides/naples-hero.webp",
+  "description": "Ville volcanique de ruelles vivantes, pizza, art baroque, musées et vues sur la baie.",
+  "reading_time": 25,
+  "featured": false,
+  "featured_title": "Naples : art, ruelles et baie en 3 jours",
+  "featured_subtitle": "Trois jours entre le centre historique, les musées, le front de mer, les quartiers populaires et les vues sur le Vésuve.",
+  "tags": [
+    "Train",
+    "Gastronomie",
+    "Art"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 10 à 12 h"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 1 300 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "Trains de nuit via l’Italie"
+    }
+  ],
+  "introduction": "Naples se découvre à pied, entre ruelles vivantes, églises baroques, musées, marchés et vues sur la baie. Ancienne capitale du royaume de Naples, la ville mêle héritage antique, art baroque, culture populaire et gastronomie dans un centre dense et très vivant. En trois jours, vous pouvez visiter le Musée archéologique national, le centre historique, le front de mer, les quartiers populaires et les vues sur le Vésuve. L’arrivée à la gare de Napoli Centrale place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Musée archéologique national",
+        "description": "Grand musée avec collections de fresques, mosaïques et sculptures de Pompéi et Herculanum."
+      },
+      {
+        "name": "Centre historique",
+        "description": "Ruelles, églises baroques, palais et quartiers populaires du cœur de Naples."
+      },
+      {
+        "name": "Castel dell’Ovo",
+        "description": "Château sur un îlot au bord de la baie, avec vues sur le golfe et le Vésuve."
+      },
+      {
+        "name": "Palais royal",
+        "description": "Palais historique au bord de la baie, avec appartements royaux et jardins."
+      },
+      {
+        "name": "Certosa et Musée de San Martino",
+        "description": "Monastère et musée sur une colline, avec vues sur la baie et les quartiers de Naples."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Goûter la pizza napolitaine",
+        "description": "Déguster une pizza napolitaine dans une pizzeria traditionnelle ou contemporaine."
+      },
+      {
+        "name": "Café napolitain",
+        "description": "Prendre un café dans un bar historique ou une adresse de quartier."
+      },
+      {
+        "name": "Promenade sur le front de mer",
+        "description": "Marcher le long de la baie, entre le port, les jardins et les vues sur le Vésuve."
+      },
+      {
+        "name": "Découvrir Spaccanapoli",
+        "description": "Parcourir la rue historique qui traverse le centre, entre églises, palais et ruelles vivantes."
+      },
+      {
+        "name": "Voir Naples depuis Posillipo",
+        "description": "Monter sur les collines de Posillipo pour un panorama sur la baie et le Vésuve."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "Métro",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Funiculaire",
+        "description": "Pratique pour rejoindre les collines et les quartiers en hauteur, comme Vomero."
+      },
+      {
+        "name": "À pied",
+        "description": "Le centre historique est dense et se visite bien à pied, mais les rues peuvent être étroites et animées."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de métro pour les trajets vers les quartiers périphériques."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Centre historique et musées",
+      "description": "Une première journée au cœur de Naples, entre le centre historique, les musées et les ruelles vivantes.",
+      "steps": [
+        {
+          "time": "09:00",
+          "title": "Arrivée à Napoli Centrale",
+          "description": "Rejoignez votre hébergement ou le centre en métro. Utilisez un ticket de transport adapté à vos déplacements.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Musée archéologique national",
+          "description": "Visitez le musée pour les collections de Pompéi et Herculanum. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "13:00",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une pizzeria ou une adresse de quartier.",
+          "type": "food"
+        },
+        {
+          "time": "14:30",
+          "title": "Spaccanapoli",
+          "description": "Parcourez la rue historique qui traverse le centre, entre églises, palais et ruelles vivantes.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Église du Gesù Nuovo et Santa Chiara",
+          "description": "Visitez les églises baroques du centre et le cloître de Santa Chiara.",
+          "type": "visit"
+        },
+        {
+          "time": "18:00",
+          "title": "Café napolitain",
+          "description": "Prenez un café dans un bar historique ou une adresse de quartier.",
+          "type": "food"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner napolitain",
+          "description": "Terminez par une pizzeria ou une adresse de cuisine napolitaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Front de mer, palais royal et vues",
+      "description": "Une journée entre le front de mer, les palais, les jardins et les vues sur la baie.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Palais royal",
+          "description": "Visitez le palais royal et ses appartements royaux. Vérifiez les horaires et les accès.",
+          "type": "visit"
+        },
+        {
+          "time": "11:00",
+          "title": "Front de mer et Lungomare",
+          "description": "Marchez le long de la baie, entre le port, les jardins et les vues sur le Vésuve.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner près du front de mer",
+          "description": "Faites une pause dans une adresse de quartier ou près du front de mer.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Castel dell’Ovo",
+          "description": "Rejoignez le château sur l’îlot pour les vues sur la baie et le golfe. Vérifiez les conditions d’accès.",
+          "type": "visit"
+        },
+        {
+          "time": "16:00",
+          "title": "Borgo Marinari",
+          "description": "Flânez dans le quartier de pêcheurs au pied du château, entre cafés et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner napolitain",
+          "description": "Terminez par une pizzeria ou une adresse de cuisine napolitaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Vomero, Certosa et quartiers vivants",
+      "description": "Une dernière journée plus souple entre collines, monastères, quartiers vivants et panoramas.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Funiculaire vers Vomero",
+          "description": "Prenez le funiculaire vers Vomero pour rejoindre les collines et les quartiers en hauteur.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Certosa et Musée de San Martino",
+          "description": "Visitez le monastère et le musée pour les vues sur la baie et les quartiers de Naples.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner à Vomero",
+          "description": "Faites une pause dans une adresse de quartier ou près de la Certosa.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Château Sant’Elmo",
+          "description": "Visitez le château et profitez des vues sur la ville et la baie.",
+          "type": "visit"
+        },
+        {
+          "time": "16:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Quartier Chiaia",
+          "description": "Flânez dans Chiaia, entre rues élégantes, cafés et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner napolitain",
+          "description": "Terminez par une pizzeria ou une adresse de cuisine napolitaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est doux, avec moins de foule, mais certains musées ont des horaires réduits."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-subway",
+      "content": "Naples dispose d’un réseau intégré de métro, funiculaire et bus. Le centre historique se visite principalement à pied, mais les funiculaires sont utiles pour les collines."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le Musée archéologique national et les visites guidées à l’avance. Le Castel dell’Ovo peut nécessiter une réservation selon les travaux et les conditions d’accès."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "Le Musée archéologique national, Spaccanapoli, le front de mer, le Castel dell’Ovo, la Certosa de San Martino et une pizza napolitaine."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les ruelles, les églises et les musées. <strong>Chiaia</strong> et <strong>Posillipo</strong> sont plus résidentiels et élégants. <strong>Vomero</strong> offre des vues sur la ville. <strong>Le front de mer</strong> relie le port, les jardins et les quartiers vivants.</p>"
+    },
+    {
+      "id": "art",
+      "title": "Art et archéologie",
+      "icon": "fa-landmark",
+      "content": "<p>Naples est une capitale de l’art et de l’archéologie. Le Musée archéologique national, les églises baroques et les palais historiques constituent les repères majeurs. Les collections de Pompéi et Herculanum sont parmi les plus importantes au monde.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie napolitaine",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine napolitaine est marquée par la pizza, les pâtes, les produits de la mer et les pâtisseries. Goûtez pizza napolitaine, spaghetti alle vongole, sfogliatella ou babà selon la saison. Les pizzerias et les petites adresses de quartier sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Castel dell’Ovo",
+      "description": "Château sur un îlot au bord de la baie, avec vues sur le golfe et le Vésuve.",
+      "type": "castle",
+      "km_from_paris": 1300,
+      "lat": 40.8417,
+      "lon": 14.2422,
+      "best_side": "sunset"
+    },
+    {
+      "name": "Spaccanapoli",
+      "description": "Rue historique traversant le centre, avec églises, palais et ruelles vivantes.",
+      "type": "street",
+      "km_from_paris": 1300,
+      "lat": 40.8518,
+      "lon": 14.2587,
+      "best_side": "morning"
+    },
+    {
+      "name": "Certosa de San Martino",
+      "description": "Monastère sur une colline avec vues sur la baie et les quartiers de Naples.",
+      "type": "monastery",
+      "km_from_paris": 1300,
+      "lat": 40.8389,
+      "lon": 14.2389,
+      "best_side": "afternoon"
+    }
+  ]
+}

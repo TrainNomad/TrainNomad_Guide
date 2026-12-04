@@ -1,0 +1,308 @@
+{
+  "slug": "budapest",
+  "name": "Budapest",
+  "country": "Hongrie",
+  "country_code": "HU",
+  "image": "/assets/guides/budapest-cover.webp",
+  "hero_image": "/assets/guides/budapest-hero.webp",
+  "description": "Capitale hongroise du Danube, entre parlement, bains thermals, ruines bars, cafés et architecture impériale.",
+  "reading_time": 25,
+  "featured": false,
+  "featured_title": "Budapest : Danube et bains en 3 jours",
+  "featured_subtitle": "Trois jours entre le Parlement, le château de Buda, les bains thermals, les ruines bars et les quartiers vivants.",
+  "tags": [
+    "Train",
+    "Danube",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 14 à 16 h"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 1 500 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "Trains de nuit via l’Europe"
+    }
+  ],
+  "introduction": "Budapest se découvre à pied et en tram, entre le Danube, le Parlement, le château de Buda, les bains thermals, les ruines bars et les quartiers vivants. Capitale de la Hongrie, la ville mêle héritage impérial, architecture art nouveau, culture contemporaine et gastronomie dans un centre dense et très animé. En trois jours, vous pouvez visiter le Parlement, le château de Buda, les bains thermals, les ruines bars et les quartiers comme Pest ou Buda. L’arrivée à la gare de Budapest-Keleti place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Parlement hongrois",
+        "description": "Grand bâtiment néogothique au bord du Danube, avec salles, coupole et vues sur la ville."
+      },
+      {
+        "name": "Château de Buda",
+        "description": "Palais historique sur une colline, avec musées, jardins et vues sur le Danube."
+      },
+      {
+        "name": "Bains Széchenyi",
+        "description": "Grands bains thermals avec piscines, saunas et architecture néo-baroque."
+      },
+      {
+        "name": "Pont des Chaînes",
+        "description": "Pont emblématique reliant Buda et Pest au-dessus du Danube."
+      },
+      {
+        "name": "Basilique Saint-Étienne",
+        "description": "Grande basilique néoclassique avec coupole, crypte et vues sur la ville."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Bains thermals",
+        "description": "Découvrir les bains thermals de Budapest, avec piscines, saunas et architecture historique."
+      },
+      {
+        "name": "Ruins bar",
+        "description": "Découvrir les ruines bars, cafés alternatifs installés dans d’anciens bâtiments abandonnés."
+      },
+      {
+        "name": "Balade sur le Danube",
+        "description": "Marcher le long du fleuve, entre les ponts, les quais et les vues sur la ville."
+      },
+      {
+        "name": "Soirée dans un quartier vivant",
+        "description": "Découvrir Pest, Buda ou les quartiers alternatifs pour une ambiance plus locale."
+      },
+      {
+        "name": "Voir Budapest depuis le Gellért",
+        "description": "Monter sur la colline du Gellért pour un panorama sur la ville et le Danube."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les quartiers historiques, les quais et les musées."
+      },
+      {
+        "name": "Tram",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Métro",
+        "description": "Réseau rapide et efficace pour les trajets plus longs, avec plusieurs lignes desservant le centre."
+      },
+      {
+        "name": "Pass transport",
+        "description": "Titre valable pour plusieurs trajets dans la zone choisie, pratique pour les séjours de plusieurs jours."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Parlement, Danube et Pest",
+      "description": "Une première journée au cœur de Budapest, entre le Parlement, le Danube et les quartiers de Pest.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à Budapest-Keleti",
+          "description": "Rejoignez votre hébergement ou le centre en métro ou en tram selon votre hébergement. La gare est proche du centre.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Parlement hongrois",
+          "description": "Visitez le Parlement et ses salles. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner dans Pest",
+          "description": "Faites une pause dans une adresse de quartier ou près du Parlement.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Pont des Chaînes",
+          "description": "Traversez le pont des Chaînes pour relier Buda et Pest.",
+          "type": "leisure"
+        },
+        {
+          "time": "15:00",
+          "title": "Basilique Saint-Étienne",
+          "description": "Visitez la basilique et montez à la coupole si les conditions le permettent.",
+          "type": "visit"
+        },
+        {
+          "time": "17:00",
+          "title": "Ruins bar",
+          "description": "Découvrez les ruines bars, cafés alternatifs installés dans d’anciens bâtiments abandonnés.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner hongrois",
+          "description": "Terminez par une adresse hongroise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Château de Buda, bains et panoramas",
+      "description": "Une journée entre le château de Buda, les bains thermals et les panoramas sur la ville.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Château de Buda",
+          "description": "Visitez le château et ses musées. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "11:30",
+          "title": "Colline du château",
+          "description": "Marchez le long des remparts et profitez des vues sur le Danube et la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "13:00",
+          "title": "Déjeuner à Buda",
+          "description": "Faites une pause dans une adresse de quartier ou près du château.",
+          "type": "food"
+        },
+        {
+          "time": "14:30",
+          "title": "Bains Széchenyi",
+          "description": "Découvrez les bains thermals, avec piscines, saunas et architecture néo-baroque. Réservez à l’avance.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:30",
+          "title": "Retour vers Pest",
+          "description": "Revenez vers Pest pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner hongrois",
+          "description": "Terminez par une adresse hongroise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Gellért, marché et quartiers vivants",
+      "description": "Une dernière journée plus souple entre la colline du Gellért, les marchés, les quartiers vivants et les panoramas.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Colline du Gellért",
+          "description": "Commencez par la colline du Gellért pour un panorama sur la ville et le Danube.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Marché central",
+          "description": "Découvrez le marché central pour les produits, les spécialités et l’ambiance locale.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner au marché",
+          "description": "Faites une pause dans une adresse de quartier ou près du marché.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Quartier juif et ruines bars",
+          "description": "Parcourez le quartier juif et les ruines bars, entre cafés, boutiques et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:30",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:30",
+          "title": "Dernier dîner hongrois",
+          "description": "Terminez par une adresse hongroise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et le début de l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent froid, mais les bains thermals, les cafés et les marchés de Noël rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Budapest se découvre principalement à pied. Le tram et le métro sont pratiques pour les trajets entre quartiers et vers les zones plus éloignées. Un pass transport est le plus simple pour un court séjour."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le Parlement et les bains thermals à l’avance. Les musées et les visites guidées doivent aussi être réservés selon la période."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "Le Parlement, le château de Buda, les bains Széchenyi, le pont des Chaînes, la basilique Saint-Étienne, les ruines bars et un quartier vivant."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Pest</strong> concentre les monuments, les rues commerçantes et les ruines bars. <strong>Buda</strong> est plus résidentiel et historique, avec le château et les collines. <strong>Le quartier juif</strong> est vivant et alternatif. <strong>Le Gellért</strong> offre une ambiance plus naturelle et panoramique.</p>"
+    },
+    {
+      "id": "danube",
+      "title": "Danube et histoire",
+      "icon": "fa-water",
+      "content": "<p>Budapest est une ville du Danube. Le Parlement, le château de Buda, les ponts et les quais constituent les repères majeurs. Les bains thermals, les ruines bars et les quartiers historiques complètent cette immersion dans la culture hongroise.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie hongroise",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine hongroise est marquée par les produits du terroir, les viandes, les piments et les pâtisseries. Goûtez goulash, lángos, kürtőskalács ou spécialités hongroises selon la saison. Les marchés et les petites adresses de quartier sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Parlement hongrois",
+      "description": "Grand bâtiment néogothique au bord du Danube, avec salles, coupole et vues sur la ville.",
+      "type": "landmark",
+      "km_from_paris": 1500,
+      "lat": 47.5079,
+      "lon": 19.0458,
+      "best_side": "morning"
+    },
+    {
+      "name": "Château de Buda",
+      "description": "Palais historique sur une colline, avec musées, jardins et vues sur le Danube.",
+      "type": "palace",
+      "km_from_paris": 1500,
+      "lat": 47.4979,
+      "lon": 19.0402,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Pont des Chaînes",
+      "description": "Pont emblématique reliant Buda et Pest au-dessus du Danube.",
+      "type": "bridge",
+      "km_from_paris": 1500,
+      "lat": 47.4979,
+      "lon": 19.0402,
+      "best_side": "sunset"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "slug": "zurich",
+  "name": "Zurich",
+  "country": "Suisse",
+  "country_code": "CH",
+  "image": "/assets/guides/zurich-cover.webp",
+  "hero_image": "/assets/guides/zurich-hero.webp",
+  "description": "Ville suisse du lac, des églises, des musées, des rives et de la vie contemporaine.",
+  "reading_time": 20,
+  "featured": false,
+  "featured_title": "Zurich : lac et culture en 2 jours",
+  "featured_subtitle": "Un week-end entre le lac, la vieille ville, les musées, les rives et la gastronomie suisse.",
+  "tags": [
+    "Train",
+    "Lac",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 4 h 05"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 490 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "TGV Lyria"
+    }
+  ],
+  "introduction": "Zurich se découvre à pied, entre le lac, la vieille ville, les églises, les musées, les rives et les quartiers vivants. Capitale économique de la Suisse, la ville mêle héritage médiéval, architecture contemporaine, culture et gastronomie dans un centre compact et très animé. En deux jours, vous pouvez visiter la vieille ville, les églises, les musées, les rives du lac et les quartiers comme Kreis 4 ou Kreis 5. L’arrivée à la gare de Zurich Hauptbahnhof place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Grossmünster",
+        "description": "Église emblématique de Zurich, avec tours, vitraux et crypte romane."
+      },
+      {
+        "name": "Lac de Zurich",
+        "description": "Grand lac urbain avec promenades, jardins, bateaux et vues sur les Alpes."
+      },
+      {
+        "name": "Musée national suisse",
+        "description": "Musée consacré à l’histoire et à la culture suisses, avec collections d’art et d’objets historiques."
+      },
+      {
+        "name": "Vieille ville",
+        "description": "Quartier historique aux ruelles pavées, places, églises et maisons anciennes."
+      },
+      {
+        "name": "Lindenhof",
+        "description": "Colline historique avec jardins, vues sur la ville et vestiges romains."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Croisière sur le lac",
+        "description": "Découvrir la ville et les rives depuis le lac, avec vues sur les Alpes."
+      },
+      {
+        "name": "Balade dans la vieille ville",
+        "description": "Se promener dans les ruelles, les places et les quartiers historiques."
+      },
+      {
+        "name": "Visite du Musée national suisse",
+        "description": "Découvrir l’histoire et la culture suisses dans un cadre historique."
+      },
+      {
+        "name": "Soirée dans un quartier vivant",
+        "description": "Découvrir Kreis 4 ou Kreis 5 pour une ambiance plus locale et contemporaine."
+      },
+      {
+        "name": "Voir Zurich depuis Uetliberg",
+        "description": "Monter sur la colline d’Uetliberg pour un panorama sur la ville, le lac et les Alpes."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre la vieille ville, les rives et les musées."
+      },
+      {
+        "name": "Tram",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Bateau",
+        "description": "Pratique pour rejoindre les rives du lac ou les quartiers éloignés."
+      },
+      {
+        "name": "Pass transport",
+        "description": "Titre valable pour plusieurs trajets dans la zone choisie, pratique pour les séjours de plusieurs jours."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Vieille ville, églises et lac",
+      "description": "Une première journée au cœur de Zurich, entre la vieille ville, les églises et les rives du lac.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à Zurich Hauptbahnhof",
+          "description": "Rejoignez votre hébergement ou le centre en tram ou à pied selon votre hébergement. La gare est proche du centre.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Grossmünster",
+          "description": "Visitez l’église et ses tours. Réservez si possible pour éviter les files.",
+          "type": "visit"
+        },
+        {
+          "time": "11:00",
+          "title": "Vieille ville",
+          "description": "Parcourez les ruelles, les places et les quartiers historiques du centre.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans la vieille ville",
+          "description": "Faites une pause dans une adresse de quartier ou près de la vieille ville.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Lac de Zurich",
+          "description": "Marchez le long des rives, entre jardins, bateaux et vues sur les Alpes.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Croisière sur le lac",
+          "description": "Embarquez pour une croisière courte afin de voir la ville et les rives depuis le lac.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner suisse",
+          "description": "Terminez par une adresse suisse traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Musées, Lindenhof et quartiers vivants",
+      "description": "Une seconde journée entre les musées, la colline historique, les quartiers vivants et la gastronomie suisse.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Musée national suisse",
+          "description": "Visitez le musée pour l’histoire et la culture suisses. Fermé le lundi.",
+          "type": "visit"
+        },
+        {
+          "time": "11:30",
+          "title": "Lindenhof",
+          "description": "Montez à la colline historique pour les jardins et les vues sur la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "13:00",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse de quartier ou près du centre.",
+          "type": "food"
+        },
+        {
+          "time": "14:30",
+          "title": "Kreis 4 ou Kreis 5",
+          "description": "Flânez dans les quartiers vivants, entre cafés, boutiques et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:30",
+          "title": "Uetliberg",
+          "description": "Rejoignez Uetliberg pour un panorama sur la ville, le lac et les Alpes.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:30",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner suisse",
+          "description": "Terminez par une adresse suisse traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent froid, mais les marchés de Noël, les musées et les cafés rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Zurich se découvre principalement à pied. Le tram est pratique pour les trajets entre quartiers et vers les zones plus éloignées. Zurich est aussi cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le Musée national suisse et les visites guidées à l’avance. Les musées comme le Musée national suisse sont fermés le lundi."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "La vieille ville, le Grossmünster, le lac de Zurich, le Musée national suisse, le Lindenhof et une croisière sur le lac."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>La vieille ville</strong> concentre les monuments et les rues historiques. <strong>Kreis 4</strong> et <strong>Kreis 5</strong> sont plus vivants et contemporains. <strong>Seefeld</strong> et <strong>Wollishofen</strong> sont résidentiels et proches du lac. <strong>Uetliberg</strong> offre une ambiance plus naturelle et panoramique.</p>"
+    },
+    {
+      "id": "lac",
+      "title": "Lac et Alpes",
+      "icon": "fa-water",
+      "content": "<p>Zurich est une ville du lac. Le lac de Zurich, les rives, les bateaux et les vues sur les Alpes constituent les repères majeurs. Les musées, les églises et les quartiers historiques complètent cette immersion dans la culture suisse.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie suisse",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine suisse est marquée par les fromages, les pommes de terre, les viandes et les produits du terroir. Goûtez fondue, raclette, rösti ou spécialités suisses selon la saison. Les restaurants et les marchés sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Grossmünster",
+      "description": "Église emblématique de Zurich, avec tours, vitraux et crypte romane.",
+      "type": "church",
+      "km_from_paris": 490,
+      "lat": 47.3702,
+      "lon": 8.5437,
+      "best_side": "morning"
+    },
+    {
+      "name": "Lac de Zurich",
+      "description": "Grand lac urbain avec promenades, jardins, bateaux et vues sur les Alpes.",
+      "type": "lake",
+      "km_from_paris": 490,
+      "lat": 47.3566,
+      "lon": 8.5522,
+      "best_side": "sunset"
+    },
+    {
+      "name": "Lindenhof",
+      "description": "Colline historique avec jardins, vues sur la ville et vestiges romains.",
+      "type": "park",
+      "km_from_paris": 490,
+      "lat": 47.3736,
+      "lon": 8.5414,
+      "best_side": "afternoon"
+    }
+  ]
+}

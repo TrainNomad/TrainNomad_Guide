@@ -1,0 +1,308 @@
+{
+  "slug": "vienna",
+  "name": "Vienne",
+  "country": "Autriche",
+  "country_code": "AT",
+  "image": "/assets/guides/vienna-cover.webp",
+  "hero_image": "/assets/guides/vienna-hero.webp",
+  "description": "Capitale autrichienne de palais impériaux, cafés historiques, musique classique et architecture baroque.",
+  "reading_time": 25,
+  "featured": false,
+  "featured_title": "Vienne : palais et cafés en 3 jours",
+  "featured_subtitle": "Trois jours entre le château de Schönbrunn, le Belvédère, les cafés historiques, les musées et les quartiers vivants.",
+  "tags": [
+    "Train de nuit",
+    "Culture",
+    "Architecture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 10 à 12 h"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 1 030 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "Trains de nuit via l’Allemagne"
+    }
+  ],
+  "introduction": "Vienne se découvre à pied, entre palais impériaux, cafés historiques, musées et rues baroques. Ancienne capitale de l’Empire austro-hongrois, la ville mêle héritage impérial, art moderne et vie contemporaine dans un centre compact et très vivant. En trois jours, vous pouvez visiter le château de Schönbrunn, le Belvédère, la cathédrale Saint-Étienne, les musées du quartier des musées et les cafés historiques du centre. L’arrivée à la gare de Wien Hauptbahnhof place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Château de Schönbrunn",
+        "description": "Ancienne résidence impériale avec jardins, palais, fontaines et vues sur la ville."
+      },
+      {
+        "name": "Belvédère",
+        "description": "Ensemble de palais baroques abritant des collections d’art, notamment des œuvres de Klimt et de Schiele."
+      },
+      {
+        "name": "Cathédrale Saint-Étienne",
+        "description": "Cathédrale gothique emblématique au cœur du centre historique, avec tours, crypte et vitraux."
+      },
+      {
+        "name": "Hofburg",
+        "description": "Ancien palais impérial au centre de Vienne, avec musées, bibliothèque nationale et écuries espagnoles."
+      },
+      {
+        "name": "Musée d’histoire de l’art",
+        "description": "Grand musée d’art avec collections de peintures, sculptures et objets antiques."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Café viennois",
+        "description": "Faire une pause dans un café historique, avec café viennois, pâtisseries et ambiance littéraire."
+      },
+      {
+        "name": "Concert classique",
+        "description": "Assister à un concert de musique classique dans une salle historique ou une église."
+      },
+      {
+        "name": "Promenade dans le Prater",
+        "description": "Se promener dans le grand parc du Prater, avec ses allées, ses attractions et ses vues sur la ville."
+      },
+      {
+        "name": "Voir Vienne depuis le Donauturm",
+        "description": "Monter à la tour du Danube pour un panorama sur la ville, le fleuve et les collines environnantes."
+      },
+      {
+        "name": "Dîner dans une Beisl",
+        "description": "Goûter la cuisine autrichienne traditionnelle dans une Beisl, taverne populaire et conviviale."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "Métro (U-Bahn)",
+        "description": "Réseau dense et rapide, idéal pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Tram",
+        "description": "Très pratique pour les trajets courts et pour découvrir la ville en surface, notamment sur les grands axes."
+      },
+      {
+        "name": "À pied",
+        "description": "Le centre est très marchable, mais les distances entre quartiers peuvent être importantes : prévoyez de bonnes chaussures."
+      },
+      {
+        "name": "Pass transport 24 h",
+        "description": "Titre valable 24 heures dans la zone centrale de Vienne, avec voyages illimités sur les réseaux urbains inclus."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Centre historique et Hofburg",
+      "description": "Une première journée au cœur de Vienne, entre la cathédrale, le palais impérial et les cafés historiques.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à Wien Hauptbahnhof",
+          "description": "Rejoignez votre hébergement ou le centre en métro. Utilisez un pass transport 24 h pour les déplacements de la journée.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Cathédrale Saint-Étienne",
+          "description": "Visitez la cathédrale gothique et son horloge astronomique. Vérifiez les horaires de la crypte et de la tour si vous souhaitez monter.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une Beisl ou une adresse de cuisine autrichienne autour de Stephansplatz.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Hofburg",
+          "description": "Visitez le palais impérial et ses musées, ou la bibliothèque nationale selon vos centres d’intérêt.",
+          "type": "visit"
+        },
+        {
+          "time": "16:00",
+          "title": "Café viennois",
+          "description": "Faites une pause dans un café historique du centre, avec café viennois et pâtisseries.",
+          "type": "food"
+        },
+        {
+          "time": "17:30",
+          "title": "Graben et Kärntner Straße",
+          "description": "Flânez dans les rues commerçantes du centre, entre façades baroques et vitrines.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner dans le centre",
+          "description": "Dînez dans le centre ou dans une Beisl de quartier.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Schönbrunn et Belvédère",
+      "description": "Une journée entre palais impériaux, jardins et collections d’art.",
+      "steps": [
+        {
+          "time": "09:00",
+          "title": "Château de Schönbrunn",
+          "description": "Réservez votre créneau et arrivez tôt pour visiter le palais et les jardins. Le château est ouvert tous les jours de l’année.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner à Schönbrunn ou Hietzing",
+          "description": "Faites une pause dans une adresse près du château ou dans le quartier de Hietzing.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Belvédère",
+          "description": "Rejoignez le Belvédère pour les collections d’art, notamment les œuvres de Klimt et de Schiele.",
+          "type": "visit"
+        },
+        {
+          "time": "16:30",
+          "title": "Jardins du Belvédère",
+          "description": "Promenez-vous dans les jardins baroques et profitez des vues sur la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une pause dans un café ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Concert classique ou dîner",
+          "description": "Choisissez un concert de musique classique ou un dîner dans une Beisl selon vos envies.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Musées, Prater et panoramas",
+      "description": "Une dernière journée plus souple entre musées, parcs, quartiers vivants et panoramas.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Quartier des musées",
+          "description": "Commencez par le quartier des musées, avec le Musée d’histoire de l’art, le Musée d’histoire naturelle ou le Leopold Museum.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans le quartier des musées",
+          "description": "Faites une pause dans une adresse de quartier ou près de MuseumsQuartier.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Prater",
+          "description": "Rejoignez le grand parc du Prater pour une promenade, une attraction ou une vue depuis la grande roue.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Donauturm ou Donauinsel",
+          "description": "Montez à la tour du Danube pour un panorama sur la ville, ou promenez-vous le long du fleuve.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner viennois",
+          "description": "Choisissez une adresse de quartier ou une Beisl pour terminer le séjour.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et le début de l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent froid, mais les cafés, les musées et les marchés de Noël rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-subway",
+      "content": "Vienne dispose d’un réseau intégré de métro, tram et bus. Le pass transport 24 h est le plus simple pour un court séjour : il coûte environ 9,70 € et donne accès pendant 24 heures à la zone centrale de Vienne."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le château de Schönbrunn et le Belvédère à l’avance. Les musées du centre peuvent aussi nécessiter une réservation selon la période."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "Le château de Schönbrunn, le Belvédère, la cathédrale Saint-Étienne, le Hofburg, un café viennois et un concert classique."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les monuments impériaux et les cafés historiques. <strong>Le quartier des musées</strong> rassemble les grands musées d’art et de sciences. <strong>Hietzing</strong> est résidentiel et proche de Schönbrunn. <strong>Le Prater</strong> et <strong>Leopoldstadt</strong> offrent une ambiance plus populaire et vivante.</p>"
+    },
+    {
+      "id": "imperial",
+      "title": "Héritage impérial",
+      "icon": "fa-crown",
+      "content": "<p>Vienne porte les traces de l’Empire austro-hongrois. Le château de Schönbrunn, le Hofburg et le Belvédère constituent les repères majeurs de cet héritage. Les cafés historiques, les salles de concert et les musées complètent cette immersion dans la culture impériale.</p>"
+    },
+    {
+      "id": "cafes",
+      "title": "Cafés viennois",
+      "icon": "fa-coffee",
+      "content": "<p>Les cafés viennois sont une institution. Prenez le temps de vous asseoir, de commander un café viennois et une pâtisserie, et de profiter de l’ambiance littéraire et historique. Certains cafés sont ouverts depuis le XIXe siècle.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Château de Schönbrunn",
+      "description": "Palais baroque et jardins, avec vues sur la ville et les collines environnantes.",
+      "type": "palace",
+      "km_from_paris": 1030,
+      "lat": 48.1855,
+      "lon": 16.3122,
+      "best_side": "morning"
+    },
+    {
+      "name": "Cathédrale Saint-Étienne",
+      "description": "Cathédrale gothique au cœur du centre historique, avec tours et vitraux.",
+      "type": "landmark",
+      "km_from_paris": 1030,
+      "lat": 48.2085,
+      "lon": 16.3731,
+      "best_side": "sunset"
+    },
+    {
+      "name": "Belvédère",
+      "description": "Ensemble de palais baroques avec jardins et vues sur la ville.",
+      "type": "palace",
+      "km_from_paris": 1030,
+      "lat": 48.1919,
+      "lon": 16.3808,
+      "best_side": "afternoon"
+    }
+  ]
+}

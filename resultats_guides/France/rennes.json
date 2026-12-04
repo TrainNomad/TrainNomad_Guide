@@ -1,0 +1,271 @@
+{
+  "slug": "rennes",
+  "name": "Rennes",
+  "country": "France",
+  "country_code": "FR",
+  "image": "/assets/guides/rennes-cover.webp",
+  "hero_image": "/assets/guides/rennes-hero.webp",
+  "description": "Capitale bretonne de maisons à colombages, parcs, marchés, culture et vie étudiante.",
+  "reading_time": 20,
+  "featured": false,
+  "featured_title": "Rennes : Bretagne et culture en 2 jours",
+  "featured_subtitle": "Un week-end entre le Parlement de Bretagne, le Thabor, les maisons à colombages, les marchés et les quartiers vivants.",
+  "tags": [
+    "Train",
+    "Bretagne",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 1 h 30"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 350 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "TGV"
+    }
+  ],
+  "introduction": "Rennes se découvre à pied, entre les maisons à colombages, le Parlement de Bretagne, le parc du Thabor, les marchés et les quartiers vivants. Capitale de la Bretagne, la ville mêle héritage breton, architecture classique, culture contemporaine et vie étudiante dans un centre compact et très animé. En deux jours, vous pouvez visiter le Parlement, flâner dans le Thabor, découvrir les quartiers historiques et goûter la gastronomie bretonne. L’arrivée à la gare de Rennes place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Parlement de Bretagne",
+        "description": "Palais de justice historique avec salles décorées, tapisseries et vues sur la ville."
+      },
+      {
+        "name": "Parc du Thabor",
+        "description": "Grand parc urbain avec jardins, serres, allées ombragées et vues sur la ville."
+      },
+      {
+        "name": "Musée des Beaux-Arts",
+        "description": "Musée d’art avec collections de peintures, sculptures et arts anciens et modernes."
+      },
+      {
+        "name": "Place Sainte-Anne",
+        "description": "Place vivante au cœur du centre, avec cafés, boutiques et maisons à colombages."
+      },
+      {
+        "name": "Marché des Lices",
+        "description": "Grand marché du samedi matin, avec produits frais, spécialités bretonnes et ambiance locale."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Goûter la gastronomie bretonne",
+        "description": "Déguster galettes, crêpes, cidre ou produits de la mer selon la saison."
+      },
+      {
+        "name": "Balade dans les quartiers historiques",
+        "description": "Se promener dans les rues pavées, les places et les quartiers à colombages."
+      },
+      {
+        "name": "Visite du Parlement",
+        "description": "Découvrir les salles décorées et l’histoire politique de la Bretagne."
+      },
+      {
+        "name": "Soirée dans un bar à bière",
+        "description": "Terminer la journée dans un bar à bière ou un pub breton."
+      },
+      {
+        "name": "Voir Rennes depuis le Thabor",
+        "description": "Profiter des allées et des points de vue du parc pour une pause au vert."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les quartiers historiques, les parcs et les marchés."
+      },
+      {
+        "name": "Métro",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Vélo",
+        "description": "Rennes est cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de métro pour les trajets vers les quartiers périphériques."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Parlement, centre historique et Thabor",
+      "description": "Une première journée au cœur de Rennes, entre le Parlement, les maisons à colombages et le parc.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à la gare de Rennes",
+          "description": "Rejoignez le centre historique à pied ou en métro selon votre hébergement. La gare est proche du centre.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Parlement de Bretagne",
+          "description": "Visitez le Parlement et ses salles décorées. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une crêperie ou une adresse de quartier.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Place Sainte-Anne et centre historique",
+          "description": "Parcourez les rues pavées, les maisons à colombages et les places du centre.",
+          "type": "leisure"
+        },
+        {
+          "time": "15:30",
+          "title": "Parc du Thabor",
+          "description": "Promenez-vous dans le parc, entre jardins, serres et allées ombragées.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:30",
+          "title": "Musée des Beaux-Arts",
+          "description": "Visitez le musée pour les collections d’art anciennes et modernes. Entrée gratuite le premier dimanche du mois.",
+          "type": "visit"
+        },
+        {
+          "time": "19:30",
+          "title": "Dîner breton",
+          "description": "Terminez par une crêperie ou une adresse de cuisine bretonne.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Marché, musées et quartiers vivants",
+      "description": "Une seconde journée entre le marché, les musées, les quartiers vivants et la gastronomie bretonne.",
+      "steps": [
+        {
+          "time": "09:00",
+          "title": "Marché des Lices",
+          "description": "Commencez par le marché des Lices, surtout vivant le samedi matin, pour les produits et les spécialités bretonnes.",
+          "type": "leisure"
+        },
+        {
+          "time": "10:30",
+          "title": "Musée de Bretagne",
+          "description": "Visitez le musée de Bretagne pour l’histoire et la culture de la région.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une crêperie ou une adresse de quartier.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Quartier Sainte-Anne",
+          "description": "Flânez dans les rues de Sainte-Anne, entre cafés, boutiques et maisons à colombages.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Parc de Bréquigny ou Vilaine",
+          "description": "Choisissez une promenade au bord de la Vilaine ou dans un parc selon vos envies.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner breton",
+          "description": "Terminez par une crêperie ou une adresse de cuisine bretonne.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent pluvieux, mais les musées, les cafés et les marchés rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Rennes se découvre principalement à pied. Le métro est pratique pour les trajets entre quartiers et vers les zones plus éloignées. Rennes est aussi très cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le Parlement de Bretagne et les visites guidées à l’avance. Les musées comme le Musée des Beaux-Arts ou le Musée de Bretagne sont gratuits le premier dimanche du mois."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "Le Parlement de Bretagne, le parc du Thabor, le marché des Lices, les maisons à colombages, le Musée des Beaux-Arts et une crêperie bretonne."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les maisons à colombages, les places et les rues commerçantes. <strong>Sainte-Anne</strong> est le quartier le plus vivant, avec cafés et boutiques. <strong>Le Thabor</strong> est résidentiel et verdoyant. <strong>Saint-Hélier</strong> et <strong>Villejean</strong> offrent une ambiance plus locale et étudiante.</p>"
+    },
+    {
+      "id": "bretagne",
+      "title": "Culture bretonne",
+      "icon": "fa-anchor",
+      "content": "<p>Rennes est la capitale de la Bretagne. Le Parlement, les musées, les marchés et les crêperies constituent les repères majeurs de cet héritage. Les visites guidées et les dégustations permettent de découvrir la culture bretonne dans son contexte.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie bretonne",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine bretonne est marquée par les galettes, les crêpes, le cidre, les produits de la mer et les produits du terroir. Les crêperies et les marchés sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Parlement de Bretagne",
+      "description": "Palais de justice historique avec salles décorées et vues sur la ville.",
+      "type": "landmark",
+      "km_from_paris": 350,
+      "lat": 48.1102,
+      "lon": -1.6803,
+      "best_side": "morning"
+    },
+    {
+      "name": "Parc du Thabor",
+      "description": "Grand parc urbain avec jardins, serres et allées ombragées.",
+      "type": "park",
+      "km_from_paris": 350,
+      "lat": 48.1147,
+      "lon": -1.6742,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Place Sainte-Anne",
+      "description": "Place vivante au cœur du centre, avec cafés, boutiques et maisons à colombages.",
+      "type": "plaza",
+      "km_from_paris": 350,
+      "lat": 48.1122,
+      "lon": -1.6797,
+      "best_side": "sunset"
+    }
+  ]
+}

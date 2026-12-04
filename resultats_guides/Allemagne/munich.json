@@ -1,0 +1,308 @@
+{
+  "slug": "munich",
+  "name": "Munich",
+  "country": "Allemagne",
+  "country_code": "DE",
+  "image": "/assets/guides/munich-cover.webp",
+  "hero_image": "/assets/guides/munich-hero.webp",
+  "description": "Capitale bavaroise de palais, jardins, musées, bières, alpes et culture contemporaine.",
+  "reading_time": 25,
+  "featured": false,
+  "featured_title": "Munich : palais et jardins en 3 jours",
+  "featured_subtitle": "Trois jours entre Marienplatz, la Résidence, l’English Garden, les musées, les bières et les vues sur les Alpes.",
+  "tags": [
+    "Train",
+    "Bavière",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 8 à 10 h"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 840 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "Trains de nuit via l’Allemagne"
+    }
+  ],
+  "introduction": "Munich se découvre à pied, entre Marienplatz, la Résidence, l’English Garden, les musées, les bières et les vues sur les Alpes. Capitale de la Bavière, la ville mêle héritage royal, architecture baroque, culture contemporaine et vie de quartier dans un centre compact et très vivant. En trois jours, vous pouvez visiter Marienplatz, la Résidence, l’English Garden, les musées, les bières et les quartiers comme Schwabing ou Glockenbachviertel. L’arrivée à la gare de München Hauptbahnhof place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Marienplatz",
+        "description": "Place centrale de Munich avec le Nouvel Hôtel de Ville, la Frauenkirche et les rues commerçantes."
+      },
+      {
+        "name": "Résidence de Munich",
+        "description": "Ancien palais royal avec musées, trésor et salles décorées."
+      },
+      {
+        "name": "English Garden",
+        "description": "Grand parc urbain avec jardins, rivières, allées ombragées et vues sur la ville."
+      },
+      {
+        "name": "Deutsches Museum",
+        "description": "Grand musée de sciences et de techniques avec collections interactives et expositions."
+      },
+      {
+        "name": "Nymphenburg",
+        "description": "Palais baroque avec jardins, canaux et vues sur la ville."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Bière dans un beer garden",
+        "description": "Découvrir l’atmosphère des beer gardens bavarois, avec bière, cuisine bavaroise et ambiance conviviale."
+      },
+      {
+        "name": "Balade dans l’English Garden",
+        "description": "Se promener dans le grand parc, entre jardins, rivières et allées ombragées."
+      },
+      {
+        "name": "Visite de la Résidence",
+        "description": "Découvrir l’histoire royale et l’architecture baroque dans un cadre historique."
+      },
+      {
+        "name": "Soirée dans un quartier vivant",
+        "description": "Découvrir Schwabing, Glockenbachviertel ou Haidhausen pour une ambiance plus locale."
+      },
+      {
+        "name": "Voir Munich depuis le Deutsches Museum",
+        "description": "Profiter des vues sur la ville et l’Isar depuis les espaces extérieurs."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les quartiers historiques, les jardins et les musées."
+      },
+      {
+        "name": "Métro (U-Bahn)",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Tram",
+        "description": "Pratique pour les trajets courts et pour découvrir la ville en surface, notamment sur les grands axes."
+      },
+      {
+        "name": "Pass transport",
+        "description": "Titre valable pour plusieurs trajets dans la zone choisie, pratique pour les séjours de plusieurs jours."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Marienplatz, Résidence et centre historique",
+      "description": "Une première journée au cœur de Munich, entre la place centrale, le palais royal et les rues historiques.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à München Hauptbahnhof",
+          "description": "Rejoignez votre hébergement ou le centre en métro. Utilisez un pass transport adapté à vos déplacements.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Marienplatz",
+          "description": "Commencez par Marienplatz, avec le Nouvel Hôtel de Ville et la Frauenkirche.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Résidence de Munich",
+          "description": "Visitez la Résidence et ses musées. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "13:00",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse bavaroise ou de quartier.",
+          "type": "food"
+        },
+        {
+          "time": "14:30",
+          "title": "Frauenkirche et centre historique",
+          "description": "Parcourez les rues historiques, les places et les églises du centre.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Viktualienmarkt",
+          "description": "Découvrez le marché alimentaire et les spécialités bavaroises.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Beer garden ou dîner",
+          "description": "Terminez par un beer garden ou un dîner bavarois.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "English Garden, Deutsches Museum et quartiers",
+      "description": "Une journée entre le grand parc, les musées et les quartiers vivants.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "English Garden",
+          "description": "Commencez par une promenade dans le grand parc, entre jardins, rivières et allées ombragées.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:30",
+          "title": "Deutsches Museum",
+          "description": "Visitez le musée de sciences et de techniques. Fermé les 24, 25 et 31 décembre et le 1er janvier.",
+          "type": "visit"
+        },
+        {
+          "time": "13:30",
+          "title": "Déjeuner près du musée",
+          "description": "Faites une pause dans une adresse de quartier ou près du Deutsches Museum.",
+          "type": "food"
+        },
+        {
+          "time": "15:00",
+          "title": "Glockenbachviertel",
+          "description": "Flânez dans le quartier de Glockenbachviertel, entre cafés, boutiques et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:00",
+          "title": "Isar et ponts",
+          "description": "Marchez le long de l’Isar, entre les ponts, les jardins et les vues sur la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner bavarois",
+          "description": "Terminez par une adresse bavaroise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Nymphenburg, Schwabing et panoramas",
+      "description": "Une dernière journée plus souple entre palais, jardins, quartiers vivants et panoramas.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Nymphenburg",
+          "description": "Commencez par le palais de Nymphenburg, avec ses jardins et ses canaux.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner à Nymphenburg",
+          "description": "Faites une pause dans une adresse de quartier ou près du palais.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Schwabing",
+          "description": "Flânez dans Schwabing, entre rues élégantes, cafés et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Olympiapark",
+          "description": "Rejoignez l’Olympiapark pour une promenade ou une vue sur la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner bavarois",
+          "description": "Terminez par une adresse bavaroise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et le début de l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent froid, mais les marchés de Noël, les musées et les beer gardens rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-subway",
+      "content": "Munich dispose d’un réseau intégré de métro, tram et bus. Le pass transport est le plus simple pour un court séjour : il donne accès pendant 24, 48 ou 72 heures à la zone choisie."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez la Résidence et le Deutsches Museum à l’avance. Les musées et les visites guidées doivent aussi être réservés selon la période."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "Marienplatz, la Résidence, l’English Garden, le Deutsches Museum, Nymphenburg, un beer garden et un quartier vivant."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les monuments et les rues commerçantes. <strong>Schwabing</strong> est le quartier le plus vivant, avec cafés et boutiques. <strong>Glockenbachviertel</strong> est plus alternatif et créatif. <strong>Haidhausen</strong> et <strong>Lehel</strong> offrent une ambiance plus résidentielle et élégante.</p>"
+    },
+    {
+      "id": "bavarois",
+      "title": "Culture bavaroise",
+      "icon": "fa-landmark",
+      "content": "<p>Munich est la capitale de la Bavière. Marienplatz, la Résidence, l’English Garden et les beer gardens constituent les repères majeurs de cet héritage. Les musées, les églises et les quartiers historiques complètent cette immersion dans la culture bavaroise.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie bavaroise",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine bavaroise est marquée par les produits du terroir, les bières, les fromages et les plats généreux. Goûtez pretzel, saucisse, choucroute ou bretzel selon la saison. Les beer gardens et les marchés sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Marienplatz",
+      "description": "Place centrale de Munich avec le Nouvel Hôtel de Ville, la Frauenkirche et les rues commerçantes.",
+      "type": "plaza",
+      "km_from_paris": 840,
+      "lat": 48.1374,
+      "lon": 11.5755,
+      "best_side": "morning"
+    },
+    {
+      "name": "English Garden",
+      "description": "Grand parc urbain avec jardins, rivières, allées ombragées et vues sur la ville.",
+      "type": "park",
+      "km_from_paris": 840,
+      "lat": 48.155,
+      "lon": 11.592,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Nymphenburg",
+      "description": "Palais baroque avec jardins, canaux et vues sur la ville.",
+      "type": "palace",
+      "km_from_paris": 840,
+      "lat": 48.1599,
+      "lon": 11.5042,
+      "best_side": "sunset"
+    }
+  ]
+}

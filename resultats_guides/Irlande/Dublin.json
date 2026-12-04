@@ -1,0 +1,314 @@
+{
+  "slug": "dublin",
+  "name": "Dublin",
+  "country": "Irlande",
+  "country_code": "IE",
+  "image": "/assets/guides/dublin-cover.webp",
+  "hero_image": "/assets/guides/dublin-hero.webp",
+  "description": "Capitale irlandaise de pubs, littérature, histoire, parcs et quartiers vivants.",
+  "reading_time": 25,
+  "featured": false,
+  "featured_title": "Dublin : littérature et pubs en 3 jours",
+  "featured_subtitle": "Trois jours entre Trinity College, le Guinness Storehouse, les musées, les parcs et les quartiers vivants.",
+  "tags": [
+    "Train",
+    "Littérature",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 9 à 11 h"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 1 000 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "Eurostar et trains britanniques"
+    }
+  ],
+  "introduction": "Dublin se découvre à pied, entre Trinity College, les musées, les pubs, les parcs et les quartiers vivants. Capitale de l’Irlande, la ville mêle héritage littéraire, histoire, culture contemporaine et gastronomie dans un centre compact et très vivant. En trois jours, vous pouvez visiter Trinity College, le Guinness Storehouse, les musées, les parcs et les quartiers comme Temple Bar, St Stephen’s Green ou Smithfield. L’arrivée à la gare de Dublin Heuston ou Dublin Connolly place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Trinity College",
+        "description": "Université historique avec la bibliothèque et le Livre de Kells."
+      },
+      {
+        "name": "Guinness Storehouse",
+        "description": "Musée interactif consacré à la bière Guinness, avec dégustation et vue sur Dublin."
+      },
+      {
+        "name": "Kilmainham Gaol",
+        "description": "Ancienne prison historique, lieu de mémoire de l’histoire irlandaise."
+      },
+      {
+        "name": "National Museum of Ireland",
+        "description": "Musée gratuit consacré à l’archéologie, l’histoire et la culture irlandaises."
+      },
+      {
+        "name": "St Stephen’s Green",
+        "description": "Grand parc central avec jardins, étangs et allées ombragées."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Pub traditionnel",
+        "description": "Découvrir l’atmosphère chaleureuse des pubs irlandais, avec musique, bière et cuisine simple."
+      },
+      {
+        "name": "Balade le long de la Liffey",
+        "description": "Marcher le long du fleuve, entre les ponts, les quais et les quartiers vivants."
+      },
+      {
+        "name": "Visite littéraire",
+        "description": "Découvrir les lieux liés à James Joyce, Oscar Wilde ou Samuel Beckett."
+      },
+      {
+        "name": "Marché de Temple Bar",
+        "description": "Flâner dans les rues de Temple Bar, entre boutiques, cafés et animations."
+      },
+      {
+        "name": "Soirée dans un quartier vivant",
+        "description": "Découvrir Temple Bar, Smithfield ou Stoneybatter pour une ambiance plus locale."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les musées, les parcs et les quartiers vivants."
+      },
+      {
+        "name": "Luas",
+        "description": "Tram moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de tram pour les trajets vers les quartiers périphériques."
+      },
+      {
+        "name": "Leap Card",
+        "description": "Carte de transport rechargeable, pratique pour les trajets en bus, tram et train urbain."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Trinity College, Temple Bar et pubs",
+      "description": "Une première journée au cœur de Dublin, entre l’université, les rues animées et les pubs.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à Dublin Heuston ou Connolly",
+          "description": "Rejoignez votre hébergement ou le centre en Luas ou à pied selon votre hébergement.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Trinity College",
+          "description": "Visitez le campus et la bibliothèque, avec le Livre de Kells. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner à Temple Bar",
+          "description": "Faites une pause dans une adresse de quartier ou près de Temple Bar.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Temple Bar",
+          "description": "Flânez dans les rues de Temple Bar, entre boutiques, cafés et animations.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "National Museum of Ireland",
+          "description": "Visitez le musée pour les collections d’archéologie, d’histoire et de culture irlandaises. Entrée gratuite.",
+          "type": "visit"
+        },
+        {
+          "time": "18:00",
+          "title": "Pub traditionnel",
+          "description": "Terminez la journée dans un pub traditionnel, avec musique et ambiance irlandaise.",
+          "type": "food"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner à Temple Bar",
+          "description": "Dînez dans Temple Bar ou dans un quartier vivant.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Guinness Storehouse, Kilmainham et parcs",
+      "description": "Une journée entre la bière, l’histoire irlandaise et les parcs.",
+      "steps": [
+        {
+          "time": "10:00",
+          "title": "Guinness Storehouse",
+          "description": "Visitez le musée interactif et profitez de la dégustation et de la vue sur Dublin. Réservez à l’avance.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner près de Guinness",
+          "description": "Faites une pause dans une adresse de quartier ou près du Guinness Storehouse.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Kilmainham Gaol",
+          "description": "Visitez l’ancienne prison historique et découvrez l’histoire irlandaise. Réservez à l’avance.",
+          "type": "visit"
+        },
+        {
+          "time": "16:30",
+          "title": "Phoenix Park",
+          "description": "Promenez-vous dans le grand parc de Dublin, entre jardins, allées et espaces verts.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner irlandais",
+          "description": "Terminez par une adresse irlandaise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Parcs, musées et quartiers vivants",
+      "description": "Une dernière journée plus souple entre parcs, musées, quartiers vivants et panoramas.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "St Stephen’s Green",
+          "description": "Commencez par une promenade dans le parc central, entre jardins, étangs et allées ombragées.",
+          "type": "leisure"
+        },
+        {
+          "time": "10:30",
+          "title": "National Gallery of Ireland",
+          "description": "Visitez la galerie nationale pour les collections d’art irlandais et européen. Entrée gratuite.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner à Grafton Street",
+          "description": "Faites une pause dans une adresse de quartier ou près de Grafton Street.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Dublin Castle",
+          "description": "Visitez le château de Dublin si les conditions d’accès le permettent. Vérifiez les horaires et les travaux.",
+          "type": "visit"
+        },
+        {
+          "time": "16:00",
+          "title": "Smithfield ou Stoneybatter",
+          "description": "Découvrez ces quartiers vivants pour leurs cafés, leurs rues et leur ambiance locale.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner irlandais",
+          "description": "Terminez par une adresse irlandaise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et le début de l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent pluvieux, mais les pubs, les musées et les parcs rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Dublin se découvre principalement à pied. Le Luas est pratique pour les trajets entre quartiers et vers les zones plus éloignées. Le Leap Card est le plus simple pour les transports."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le Guinness Storehouse et Kilmainham Gaol à l’avance. Les musées gratuits comme le National Museum ou la National Gallery ne nécessitent pas de réservation pour les collections permanentes."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "Trinity College, le Guinness Storehouse, Kilmainham Gaol, les musées gratuits, les parcs, les pubs et les quartiers vivants."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Temple Bar</strong> est le quartier le plus animé, avec pubs, cafés et animations. <strong>Trinity College</strong> et <strong>St Stephen’s Green</strong> sont plus élégants et culturels. <strong>Smithfield</strong> et <strong>Stoneybatter</strong> offrent une ambiance plus locale. <strong>Dublin 2</strong> et <strong>Dublin 4</strong> sont résidentiels et élégants.</p>"
+    },
+    {
+      "id": "litterature",
+      "title": "Littérature irlandaise",
+      "icon": "fa-book",
+      "content": "<p>Dublin est une capitale de la littérature, avec James Joyce, Oscar Wilde, Samuel Beckett et bien d’autres. Les musées, les bibliothèques et les quartiers liés aux écrivains permettent de découvrir cet héritage. Les visites littéraires sont une bonne option pour approfondir.</p>"
+    },
+    {
+      "id": "pubs",
+      "title": "Pubs et culture",
+      "icon": "fa-beer",
+      "content": "<p>Les pubs irlandais sont une institution. Prenez le temps de vous asseoir, de commander une bière ou un whisky, et de profiter de l’ambiance musicale et conviviale. Certains pubs sont ouverts depuis des siècles.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Trinity College",
+      "description": "Université historique avec la bibliothèque et le Livre de Kells.",
+      "type": "university",
+      "km_from_paris": 1000,
+      "lat": 53.3438,
+      "lon": -6.2546,
+      "best_side": "morning"
+    },
+    {
+      "name": "Guinness Storehouse",
+      "description": "Musée interactif consacré à la bière Guinness, avec vue sur Dublin.",
+      "type": "museum",
+      "km_from_paris": 1000,
+      "lat": 53.3428,
+      "lon": -6.2864,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "St Stephen’s Green",
+      "description": "Grand parc central avec jardins, étangs et allées ombragées.",
+      "type": "park",
+      "km_from_paris": 1000,
+      "lat": 53.3373,
+      "lon": -6.2533,
+      "best_side": "sunset"
+    }
+  ]
+}

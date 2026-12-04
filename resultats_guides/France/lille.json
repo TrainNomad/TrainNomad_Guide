@@ -1,0 +1,271 @@
+{
+  "slug": "lille",
+  "name": "Lille",
+  "country": "France",
+  "country_code": "FR",
+  "image": "/assets/guides/lille-cover.webp",
+  "hero_image": "/assets/guides/lille-hero.webp",
+  "description": "Ville du Nord de la France, entre Grand’Place, Vieille Bourse, musées, canaux et gastronomie du Nord.",
+  "reading_time": 20,
+  "featured": false,
+  "featured_title": "Lille : Nord et culture en 2 jours",
+  "featured_subtitle": "Un week-end entre la Grand’Place, la Vieille Bourse, le Palais des Beaux-Arts, les canaux et la gastronomie du Nord.",
+  "tags": [
+    "Train",
+    "Nord",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 1 h 05"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 225 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "TGV"
+    }
+  ],
+  "introduction": "Lille se découvre à pied, entre la Grand’Place, la Vieille Bourse, les musées, les canaux et les quartiers vivants. Capitale du Nord, la ville mêle héritage flamand, architecture du Nord, culture contemporaine et vie étudiante dans un centre compact et très animé. En deux jours, vous pouvez visiter le Palais des Beaux-Arts, flâner dans la Vieille Bourse, découvrir les quartiers historiques et goûter la gastronomie du Nord. L’arrivée à la gare de Lille-Europe ou Lille-Flandres place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Grand’Place",
+        "description": "Grande place centrale avec la Vieille Bourse, les cafés et les rues commerçantes."
+      },
+      {
+        "name": "Palais des Beaux-Arts",
+        "description": "Grand musée d’art avec collections de peintures, sculptures et arts anciens et modernes."
+      },
+      {
+        "name": "Vieille Bourse",
+        "description": "Ensemble historique de bâtiments autour d’une cour intérieure, avec librairies et cafés."
+      },
+      {
+        "name": "Citadelle de Lille",
+        "description": "Fortification historique avec parc, jardins et vues sur la ville."
+      },
+      {
+        "name": "Vieux-Lille",
+        "description": "Quartier historique aux ruelles pavées, maisons anciennes, boutiques et cafés."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Goûter la gastronomie du Nord",
+        "description": "Déguster welsh, carbonnade flamande, gaufres ou produits du Nord selon la saison."
+      },
+      {
+        "name": "Balade dans le Vieux-Lille",
+        "description": "Se promener dans les rues pavées, les places et les quartiers historiques."
+      },
+      {
+        "name": "Visite du Palais des Beaux-Arts",
+        "description": "Découvrir les collections d’art anciennes et modernes dans un cadre historique."
+      },
+      {
+        "name": "Soirée dans un estaminet",
+        "description": "Terminer la journée dans un estaminet, taverne traditionnelle du Nord."
+      },
+      {
+        "name": "Voir Lille depuis la Citadelle",
+        "description": "Profiter des allées et des points de vue du parc pour une pause au vert."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les quartiers historiques, les musées et les canaux."
+      },
+      {
+        "name": "Métro",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Vélo",
+        "description": "Lille est cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de métro pour les trajets vers les quartiers périphériques."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Grand’Place, Vieille Bourse et Palais des Beaux-Arts",
+      "description": "Une première journée au cœur de Lille, entre la Grand’Place, la Vieille Bourse et les musées.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à la gare de Lille-Europe ou Lille-Flandres",
+          "description": "Rejoignez le centre historique à pied ou en métro selon votre hébergement. Les gares sont proches du centre.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Grand’Place",
+          "description": "Commencez par la Grand’Place, avec la Vieille Bourse et les cafés.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Vieille Bourse",
+          "description": "Visitez la Vieille Bourse, ses librairies et sa cour intérieure.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans le Vieux-Lille",
+          "description": "Faites une pause dans une adresse de quartier ou près de la Grand’Place.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Palais des Beaux-Arts",
+          "description": "Visitez le musée pour les collections d’art anciennes et modernes. Fermé le mardi.",
+          "type": "visit"
+        },
+        {
+          "time": "16:30",
+          "title": "Vieux-Lille",
+          "description": "Flânez dans les rues pavées, les places et les quartiers historiques.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:30",
+          "title": "Estaminet ou dîner",
+          "description": "Terminez par un estaminet ou un dîner du Nord.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Citadelle, canaux et quartiers vivants",
+      "description": "Une seconde journée entre la Citadelle, les canaux, les quartiers vivants et la gastronomie du Nord.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Citadelle de Lille",
+          "description": "Commencez par la Citadelle, avec son parc, ses jardins et ses vues sur la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Canaux et Deûle",
+          "description": "Marchez le long de la Deûle, entre quais, ponts et quartiers vivants.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse de quartier ou près du centre.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Musée de l’Hospice Comtesse",
+          "description": "Visitez le musée pour l’histoire et la culture du Nord.",
+          "type": "visit"
+        },
+        {
+          "time": "16:00",
+          "title": "Quartier Wazemmes",
+          "description": "Flânez dans Wazemmes, entre rues vivantes, cafés et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner du Nord",
+          "description": "Terminez par une adresse de cuisine du Nord.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent pluvieux, mais les musées, les cafés et les estaminets rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Lille se découvre principalement à pied. Le métro est pratique pour les trajets entre quartiers et vers les zones plus éloignées. Lille est aussi cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le Palais des Beaux-Arts et les visites guidées à l’avance. Les musées comme le Palais des Beaux-Arts sont fermés le mardi."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "La Grand’Place, la Vieille Bourse, le Palais des Beaux-Arts, le Vieux-Lille, la Citadelle et un estaminet du Nord."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les monuments et les rues commerçantes. <strong>Le Vieux-Lille</strong> est résidentiel et élégant. <strong>Wazemmes</strong> est plus vivant et populaire. <strong>Vauban</strong> et <strong>Saint-Maurice</strong> offrent une ambiance plus calme et résidentielle.</p>"
+    },
+    {
+      "id": "nord",
+      "title": "Culture du Nord",
+      "icon": "fa-landmark",
+      "content": "<p>Lille est la capitale du Nord. La Grand’Place, la Vieille Bourse, le Palais des Beaux-Arts et les estaminets constituent les repères majeurs de cet héritage. Les visites guidées et les dégustations permettent de découvrir la culture du Nord dans son contexte.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie du Nord",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine du Nord est marquée par les produits du terroir, les bières, les fromages et les plats généreux. Goûtez welsh, carbonnade flamande, gaufres ou produits du Nord selon la saison. Les estaminets et les marchés sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Grand’Place",
+      "description": "Grande place centrale avec la Vieille Bourse, les cafés et les rues commerçantes.",
+      "type": "plaza",
+      "km_from_paris": 225,
+      "lat": 50.6292,
+      "lon": 3.0573,
+      "best_side": "morning"
+    },
+    {
+      "name": "Palais des Beaux-Arts",
+      "description": "Grand musée d’art avec collections de peintures, sculptures et arts anciens et modernes.",
+      "type": "museum",
+      "km_from_paris": 225,
+      "lat": 50.6297,
+      "lon": 3.0622,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Vieux-Lille",
+      "description": "Quartier historique aux ruelles pavées, maisons anciennes, boutiques et cafés.",
+      "type": "neighborhood",
+      "km_from_paris": 225,
+      "lat": 50.6356,
+      "lon": 3.0639,
+      "best_side": "sunset"
+    }
+  ]
+}

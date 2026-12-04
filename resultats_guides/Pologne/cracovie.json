@@ -1,0 +1,308 @@
+{
+  "slug": "krakow",
+  "name": "Cracovie",
+  "country": "Pologne",
+  "country_code": "PL",
+  "image": "/assets/guides/krakow-cover.webp",
+  "hero_image": "/assets/guides/krakow-hero.webp",
+  "description": "Ancienne capitale royale de Pologne, entre château, vieille ville, marchés, églises et histoire juive.",
+  "reading_time": 25,
+  "featured": false,
+  "featured_title": "Cracovie : histoire et vieille ville en 3 jours",
+  "featured_subtitle": "Trois jours entre le château du Wawel, la place du Marché, le quartier juif de Kazimierz, les musées et les quartiers vivants.",
+  "tags": [
+    "Train",
+    "Histoire",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 14 à 16 h"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 1 300 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "Trains de nuit via l’Europe"
+    }
+  ],
+  "introduction": "Cracovie se découvre à pied, entre le château du Wawel, la place du Marché, le quartier juif de Kazimierz, les musées et les quartiers vivants. Ancienne capitale royale de Pologne, la ville mêle héritage médiéval, art gothique, culture juive et vie contemporaine dans un centre compact et très animé. En trois jours, vous pouvez visiter le château du Wawel, la place du Marché, le quartier juif de Kazimierz, les musées et les quartiers comme Podgórze ou Nowa Huta. L’arrivée à la gare de Kraków Główny place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Château du Wawel",
+        "description": "Château royal sur une colline, avec musées, cathédrale, cours et vues sur la ville."
+      },
+      {
+        "name": "Place du Marché",
+        "description": "Grande place médiévale avec la halle aux draps, l’église Sainte-Marie et les rues commerçantes."
+      },
+      {
+        "name": "Quartier juif de Kazimierz",
+        "description": "Quartier historique avec synagogues, cimetières, cafés et lieux de mémoire."
+      },
+      {
+        "name": "Musée national de Cracovie",
+        "description": "Musée d’art avec collections de peintures, sculptures et arts anciens et modernes."
+      },
+      {
+        "name": "Église Sainte-Marie",
+        "description": "Église gothique emblématique avec retable de Veit Stoss et tour accessible."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Balade dans la vieille ville",
+        "description": "Se promener dans les ruelles, les places et les quartiers historiques."
+      },
+      {
+        "name": "Visite du château du Wawel",
+        "description": "Découvrir l’histoire royale et les collections dans un cadre historique."
+      },
+      {
+        "name": "Découvrir Kazimierz",
+        "description": "Parcourir le quartier juif, entre synagogues, cafés et lieux de mémoire."
+      },
+      {
+        "name": "Soirée dans un quartier vivant",
+        "description": "Découvrir Kazimierz, Podgórze ou Nowa Huta pour une ambiance plus locale."
+      },
+      {
+        "name": "Voir Cracovie depuis la colline du Wawel",
+        "description": "Profiter des vues sur la ville et la Vistule depuis les remparts."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les quartiers historiques, les places et les musées."
+      },
+      {
+        "name": "Tram",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Vélo",
+        "description": "Cracovie est cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de tram pour les trajets vers les quartiers périphériques."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Place du Marché, églises et vieille ville",
+      "description": "Une première journée au cœur de Cracovie, entre la place du Marché, les églises et les quartiers historiques.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à Kraków Główny",
+          "description": "Rejoignez votre hébergement ou le centre à pied ou en tram selon votre hébergement. La gare est proche du centre.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Place du Marché",
+          "description": "Commencez par la place du Marché, avec la halle aux draps et l’église Sainte-Marie.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Église Sainte-Marie",
+          "description": "Visitez l’église gothique et son retable. Réservez si possible pour éviter les files.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans la vieille ville",
+          "description": "Faites une pause dans une adresse de quartier ou près de la place du Marché.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Vieille ville",
+          "description": "Parcourez les ruelles, les places et les quartiers historiques du centre.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Musée national de Cracovie",
+          "description": "Visitez le musée pour les collections d’art anciennes et modernes.",
+          "type": "visit"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner polonais",
+          "description": "Terminez par une adresse polonaise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Château du Wawel et Kazimierz",
+      "description": "Une journée entre le château royal, la colline du Wawel et le quartier juif de Kazimierz.",
+      "steps": [
+        {
+          "time": "09:00",
+          "title": "Château du Wawel",
+          "description": "Visitez le château, la cathédrale et les musées. Réservez à l’avance.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner près du Wawel",
+          "description": "Faites une pause dans une adresse de quartier ou près du château.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Kazimierz",
+          "description": "Parcourez le quartier juif, entre synagogues, cafés et lieux de mémoire.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Synagogues et cimetières",
+          "description": "Visitez les synagogues et les cimetières du quartier juif.",
+          "type": "visit"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner polonais",
+          "description": "Terminez par une adresse polonaise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Podgórze, musées et quartiers vivants",
+      "description": "Une dernière journée plus souple entre Podgórze, les musées, les quartiers vivants et les panoramas.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Podgórze",
+          "description": "Commencez par Podgórze, avec ses rues, ses places et son histoire industrielle.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Musée d’histoire de Cracovie",
+          "description": "Visitez le musée pour l’histoire et la culture de Cracovie.",
+          "type": "visit"
+        },
+        {
+          "time": "13:00",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse de quartier ou près du centre.",
+          "type": "food"
+        },
+        {
+          "time": "14:30",
+          "title": "Nowa Huta",
+          "description": "Découvrez Nowa Huta pour son architecture socialiste et son histoire industrielle.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:30",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner polonais",
+          "description": "Terminez par une adresse polonaise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et le début de l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent froid, mais les marchés de Noël, les musées et les cafés rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Cracovie se découvre principalement à pied. Le tram est pratique pour les trajets entre quartiers et vers les zones plus éloignées. Cracovie est aussi cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le château du Wawel et les visites guidées à l’avance. Les musées comme le Musée national de Cracovie peuvent nécessiter une réservation selon la période."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "La place du Marché, le château du Wawel, le quartier juif de Kazimierz, l’église Sainte-Marie, les musées et les quartiers vivants."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>La vieille ville</strong> concentre les monuments et les rues commerçantes. <strong>Kazimierz</strong> est le quartier le plus vivant, avec cafés et boutiques. <strong>Podgórze</strong> est plus industriel et historique. <strong>Nowa Huta</strong> offre une ambiance plus socialiste et résidentielle.</p>"
+    },
+    {
+      "id": "histoire",
+      "title": "Histoire et mémoire",
+      "icon": "fa-landmark",
+      "content": "<p>Cracovie est une capitale de l’histoire et de la mémoire. Le château du Wawel, la place du Marché, le quartier juif de Kazimierz et les musées constituent les repères majeurs. Les visites guidées et les lieux de mémoire permettent de découvrir cet héritage dans son contexte.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie polonaise",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine polonaise est marquée par les produits du terroir, les viandes, les pâtisseries et les soupes. Goûtez pierogi, bigos, żurek ou spécialités polonaises selon la saison. Les marchés et les petites adresses de quartier sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Place du Marché",
+      "description": "Grande place médiévale avec la halle aux draps, l’église Sainte-Marie et les rues commerçantes.",
+      "type": "plaza",
+      "km_from_paris": 1300,
+      "lat": 50.0616,
+      "lon": 19.9373,
+      "best_side": "morning"
+    },
+    {
+      "name": "Château du Wawel",
+      "description": "Château royal sur une colline, avec musées, cathédrale, cours et vues sur la ville.",
+      "type": "castle",
+      "km_from_paris": 1300,
+      "lat": 50.054,
+      "lon": 19.9354,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Kazimierz",
+      "description": "Quartier juif historique avec synagogues, cimetières, cafés et lieux de mémoire.",
+      "type": "neighborhood",
+      "km_from_paris": 1300,
+      "lat": 50.0506,
+      "lon": 19.9444,
+      "best_side": "sunset"
+    }
+  ]
+}

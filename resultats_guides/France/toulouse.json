@@ -1,0 +1,265 @@
+{
+  "slug": "toulouse",
+  "name": "Toulouse",
+  "country": "France",
+  "country_code": "FR",
+  "image": "/assets/guides/toulouse-cover.webp",
+  "hero_image": "/assets/guides/toulouse-hero.webp",
+  "description": "Ville rose de briques, canaux, aéronautique, gastronomie du Sud-Ouest et culture du Midi.",
+  "reading_time": 20,
+  "featured": false,
+  "featured_title": "Toulouse : ville rose et aéronautique en 2 jours",
+  "featured_subtitle": "Un week-end entre la place du Capitole, la Cité de l’espace, les canaux, les musées et la gastronomie du Sud-Ouest.",
+  "tags": [
+    "Train",
+    "Aéronautique",
+    "Gastronomie"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 4 h 10"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 680 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "TGV"
+    }
+  ],
+  "introduction": "Toulouse se découvre à pied, entre la place du Capitole, les canaux, les musées, les quartiers vivants et la gastronomie du Sud-Ouest. Capitale de l’Occitanie et de l’aéronautique, la ville mêle héritage méridional, architecture de briques, culture contemporaine et vie étudiante dans un centre compact et très animé. En deux jours, vous pouvez visiter la place du Capitole, la Cité de l’espace, les musées, les canaux et les quartiers comme Saint-Cyprien ou les Carmes. L’arrivée à la gare de Toulouse-Matabiau place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Place du Capitole",
+        "description": "Grande place centrale avec l’hôtel de ville, les cafés et les rues commerçantes."
+      },
+      {
+        "name": "Cité de l’espace",
+        "description": "Parc scientifique consacré à l’espace, avec expositions, simulateurs et planétarium."
+      },
+      {
+        "name": "Musée des Augustins",
+        "description": "Musée des Beaux-Arts installé dans un ancien couvent médiéval, avec sculptures et peintures."
+      },
+      {
+        "name": "Canal du Midi",
+        "description": "Canal historique classé UNESCO, avec quais, écluses et promenades ombragées."
+      },
+      {
+        "name": "Basilique Saint-Sernin",
+        "description": "Basilique romane majeure, avec crypte, cloître et vues sur la ville."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Goûter la gastronomie toulousaine",
+        "description": "Déguster cassoulet, foie gras, saucisse de Toulouse ou produits du Sud-Ouest selon la saison."
+      },
+      {
+        "name": "Balade le long du canal",
+        "description": "Marcher le long du canal du Midi, entre quais, écluses et arbres."
+      },
+      {
+        "name": "Visite de la Cité de l’espace",
+        "description": "Découvrir l’aéronautique et l’espace lors d’une visite interactive."
+      },
+      {
+        "name": "Soirée dans un bar à vins",
+        "description": "Terminer la journée dans un bar à vins ou un restaurant du Sud-Ouest."
+      },
+      {
+        "name": "Voir Toulouse depuis la Cité de l’espace",
+        "description": "Profiter des vues sur la ville et les environs depuis les espaces extérieurs."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les places, les canaux et les musées."
+      },
+      {
+        "name": "Métro",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Tram",
+        "description": "Pratique pour les trajets vers la Cité de l’espace ou les quartiers périphériques."
+      },
+      {
+        "name": "Vélo",
+        "description": "Toulouse est cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Capitole, musées et canaux",
+      "description": "Une première journée au cœur de Toulouse, entre la place du Capitole, les musées et les canaux.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à la gare de Toulouse-Matabiau",
+          "description": "Rejoignez le centre historique à pied ou en métro selon votre hébergement. La gare est proche du centre.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Place du Capitole",
+          "description": "Commencez par la place du Capitole, avec l’hôtel de ville et les cafés.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Basilique Saint-Sernin",
+          "description": "Visitez la basilique romane et sa crypte. Vérifiez les horaires et les accès.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse de cuisine du Sud-Ouest.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Musée des Augustins",
+          "description": "Visitez le musée pour les collections de sculptures et de peintures. Fermé le mercredi.",
+          "type": "visit"
+        },
+        {
+          "time": "16:30",
+          "title": "Canal du Midi",
+          "description": "Marchez le long du canal, entre quais, écluses et arbres.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:30",
+          "title": "Bar à vins ou dîner",
+          "description": "Terminez par un bar à vins ou un dîner du Sud-Ouest.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Cité de l’espace, quartiers et gastronomie",
+      "description": "Une seconde journée entre l’aéronautique, les quartiers vivants et la gastronomie du Sud-Ouest.",
+      "steps": [
+        {
+          "time": "10:00",
+          "title": "Cité de l’espace",
+          "description": "Visitez le parc scientifique consacré à l’espace, avec expositions, simulateurs et planétarium. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "13:00",
+          "title": "Déjeuner à la Cité de l’espace",
+          "description": "Faites une pause dans une adresse de quartier ou près de la Cité de l’espace.",
+          "type": "food"
+        },
+        {
+          "time": "14:30",
+          "title": "Quartier Saint-Cyprien",
+          "description": "Rejoignez Saint-Cyprien pour ses rues, ses cafés et son ambiance locale.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Les Carmes",
+          "description": "Flânez dans les Carmes, entre rues élégantes, cafés et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner toulousain",
+          "description": "Terminez par une adresse de cuisine du Sud-Ouest.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est doux, avec moins de foule, mais certains musées ont des horaires réduits."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Toulouse se découvre principalement à pied. Le métro et le tram sont pratiques pour les trajets entre quartiers et vers les zones plus éloignées. Toulouse est aussi cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez la Cité de l’espace et les visites guidées à l’avance. Les musées comme le Musée des Augustins sont fermés le mercredi."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "La place du Capitole, la Cité de l’espace, le Musée des Augustins, le canal du Midi, la basilique Saint-Sernin et un dîner du Sud-Ouest."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les monuments et les rues commerçantes. <strong>Saint-Cyprien</strong> est plus résidentiel et vivant. <strong>Les Carmes</strong> sont élégants et animés. <strong>Le canal du Midi</strong> offre une ambiance plus calme et verdoyante.</p>"
+    },
+    {
+      "id": "aeronautique",
+      "title": "Capitale aéronautique",
+      "icon": "fa-plane",
+      "content": "<p>Toulouse est la capitale de l’aéronautique. La Cité de l’espace, les musées et les quartiers liés à l’industrie constituent les repères majeurs de cet héritage. Les visites guidées et les expositions permettent de découvrir l’aéronautique dans son contexte.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie du Sud-Ouest",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine toulousaine est marquée par les produits du Sud-Ouest : foie gras, cassoulet, saucisse de Toulouse et vins locaux. Les restaurants et les marchés sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Place du Capitole",
+      "description": "Grande place centrale avec l’hôtel de ville, les cafés et les rues commerçantes.",
+      "type": "plaza",
+      "km_from_paris": 680,
+      "lat": 43.6045,
+      "lon": 1.4442,
+      "best_side": "morning"
+    },
+    {
+      "name": "Cité de l’espace",
+      "description": "Parc scientifique consacré à l’espace, avec expositions, simulateurs et planétarium.",
+      "type": "museum",
+      "km_from_paris": 680,
+      "lat": 43.5861,
+      "lon": 1.4994,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Canal du Midi",
+      "description": "Canal historique classé UNESCO, avec quais, écluses et promenades ombragées.",
+      "type": "canal",
+      "km_from_paris": 680,
+      "lat": 43.6047,
+      "lon": 1.4389,
+      "best_side": "sunset"
+    }
+  ]
+}

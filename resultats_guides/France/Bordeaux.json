@@ -1,0 +1,265 @@
+{
+  "slug": "bordeaux",
+  "name": "Bordeaux",
+  "country": "France",
+  "country_code": "FR",
+  "image": "/assets/guides/bordeaux-cover.webp",
+  "hero_image": "/assets/guides/bordeaux-hero.webp",
+  "description": "Capitale du vin, entre quais de Garonne, architecture classique, marchés et vignobles du Bordelais.",
+  "reading_time": 20,
+  "featured": false,
+  "featured_title": "Bordeaux : vin et quais en 2 jours",
+  "featured_subtitle": "Un week-end entre la Place de la Bourse, les quais de Garonne, la Cité du Vin, les marchés et les vignobles du Bordelais.",
+  "tags": [
+    "Train",
+    "Vin",
+    "Gastronomie"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 2 h 05"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 580 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "TGV"
+    }
+  ],
+  "introduction": "Bordeaux se découvre à pied, entre les quais de Garonne, la Place de la Bourse, les rues classiques et les quartiers vivants. Capitale mondiale du vin, la ville mêle héritage viticole, architecture du XVIIIe siècle et culture contemporaine dans un centre compact et très lumineux. En deux jours, vous pouvez parcourir les quais, visiter la Cité du Vin, flâner dans les marchés, découvrir les quartiers historiques et goûter la gastronomie bordelaise. L’arrivée à la gare de Bordeaux-Saint-Jean place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Place de la Bourse",
+        "description": "Place emblématique du XVIIIe siècle avec le Miroir d’eau et les vues sur la Garonne."
+      },
+      {
+        "name": "Cathédrale Saint-André",
+        "description": "Cathédrale gothique majeure avec tour Pey-Berland et vues sur la ville."
+      },
+      {
+        "name": "Cité du Vin",
+        "description": "Musée interactif consacré au vin et aux civilisations viticoles, avec dégustation au sommet."
+      },
+      {
+        "name": "Quais de Garonne",
+        "description": "Grande promenade au bord du fleuve, entre quais réhabilités, jardins et vues sur la ville."
+      },
+      {
+        "name": "Marché des Capucins",
+        "description": "Marché historique et populaire, avec produits frais, spécialités locales et ambiance vivante."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Dégustation de vin",
+        "description": "Découvrir les vins de Bordeaux lors d’une dégustation dans une cave, un bar à vin ou la Cité du Vin."
+      },
+      {
+        "name": "Croisière sur la Garonne",
+        "description": "Observer la ville depuis le fleuve, entre quais, ponts et monuments."
+      },
+      {
+        "name": "Promenade dans les quartiers historiques",
+        "description": "Se promener dans les rues classiques, les places et les quartiers résidentiels du centre."
+      },
+      {
+        "name": "Goûter la gastronomie bordelaise",
+        "description": "Déguster canelés, entrecôte à la bordelaise, huîtres ou produits du marché selon la saison."
+      },
+      {
+        "name": "Excursion dans le vignoble",
+        "description": "Rejoindre un vignoble du Bordelais pour une visite de château et une dégustation."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les quais, la Place de la Bourse et les quartiers historiques."
+      },
+      {
+        "name": "Tram",
+        "description": "Réseau moderne et efficace pour rejoindre la Cité du Vin, les quais ou les quartiers périphériques."
+      },
+      {
+        "name": "Vélo",
+        "description": "Bordeaux est très cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de tram pour les trajets vers les quartiers moins desservis."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Quais, Place de la Bourse et Cité du Vin",
+      "description": "Une première journée au cœur de Bordeaux, entre les quais, les monuments et le vin.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à la gare de Bordeaux-Saint-Jean",
+          "description": "Rejoignez le centre historique à pied ou en tram selon votre hébergement. La gare est proche des quais.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Place de la Bourse",
+          "description": "Commencez par la Place de la Bourse et le Miroir d’eau, avec vues sur la Garonne.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Quais de Garonne",
+          "description": "Marchez le long des quais, entre jardins, ponts et vues sur la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner sur les quais",
+          "description": "Faites une pause dans une adresse de quartier ou près des quais.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Cité du Vin",
+          "description": "Visitez la Cité du Vin pour son parcours interactif et sa dégustation au sommet. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "17:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner bordelais",
+          "description": "Terminez par une adresse bordelaise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Cathédrale, marchés et vignoble",
+      "description": "Une seconde journée entre monuments, marchés, gastronomie et vignobles.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Cathédrale Saint-André",
+          "description": "Visitez la cathédrale gothique et montez à la tour Pey-Berland si les conditions le permettent.",
+          "type": "visit"
+        },
+        {
+          "time": "11:00",
+          "title": "Marché des Capucins",
+          "description": "Découvrez le marché des Capucins, avec ses produits frais, ses spécialités et son ambiance vivante.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner aux Capucins",
+          "description": "Faites une pause dans une adresse de marché ou près des Capucins.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Excursion dans le vignoble",
+          "description": "Rejoignez un vignoble du Bordelais pour une visite de château et une dégustation. Prévoyez une demi-journée.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers Bordeaux",
+          "description": "Revenez vers Bordeaux pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner bordelais",
+          "description": "Terminez par une adresse bordelaise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est doux et lumineux, avec moins de foule, mais certains musées ont des horaires réduits."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Le centre historique se visite principalement à pied. Le tram est pratique pour rejoindre la Cité du Vin, les quais ou les quartiers périphériques. Bordeaux est aussi très cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez la Cité du Vin et les excursions dans le vignoble à l’avance. Les dégustations et les visites de châteaux doivent aussi être réservées selon la période."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "La Place de la Bourse, les quais de Garonne, la Cité du Vin, le marché des Capucins, la cathédrale Saint-André et une dégustation de vin."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les monuments et les rues commerçantes. <strong>Les quais de Garonne</strong> offrent une ambiance moderne et ouverte. <strong>Les Chartrons</strong> et <strong>Saint-Pierre</strong> sont plus résidentiels et vivants. <strong>Bacalan</strong> est le quartier de la Cité du Vin, plus industriel et contemporain.</p>"
+    },
+    {
+      "id": "vin",
+      "title": "Capitale du vin",
+      "icon": "fa-wine-glass",
+      "content": "<p>Bordeaux est la capitale mondiale du vin. La Cité du Vin, les caves, les bars à vin et les vignobles du Bordelais constituent les repères majeurs de cet héritage. Les dégustations et les visites de châteaux permettent de découvrir les vins de Bordeaux dans leur contexte.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie bordelaise",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine bordelaise est marquée par les produits de la mer, du terroir et du vin. Goûtez canelés, entrecôte à la bordelaise, huîtres ou produits du marché selon la saison. Les marchés et les petites adresses de quartier sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Place de la Bourse",
+      "description": "Place emblématique du XVIIIe siècle avec le Miroir d’eau et les vues sur la Garonne.",
+      "type": "plaza",
+      "km_from_paris": 580,
+      "lat": 44.8421,
+      "lon": -0.5746,
+      "best_side": "morning"
+    },
+    {
+      "name": "Cité du Vin",
+      "description": "Musée interactif consacré au vin, avec architecture contemporaine et vues sur la Garonne.",
+      "type": "museum",
+      "km_from_paris": 580,
+      "lat": 44.8628,
+      "lon": -0.5572,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Quais de Garonne",
+      "description": "Grande promenade au bord du fleuve, avec jardins, ponts et vues sur la ville.",
+      "type": "waterfront",
+      "km_from_paris": 580,
+      "lat": 44.845,
+      "lon": -0.572,
+      "best_side": "sunset"
+    }
+  ]
+}

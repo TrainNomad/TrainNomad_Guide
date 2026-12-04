@@ -1,0 +1,271 @@
+{
+  "slug": "strasbourg",
+  "name": "Strasbourg",
+  "country": "France",
+  "country_code": "FR",
+  "image": "/assets/guides/strasbourg-cover.webp",
+  "hero_image": "/assets/guides/strasbourg-hero.webp",
+  "description": "Capitale européenne de canaux, maisons à colombages, cathédrale gothique et gastronomie alsacienne.",
+  "reading_time": 20,
+  "featured": false,
+  "featured_title": "Strasbourg : canaux et Europe en 2 jours",
+  "featured_subtitle": "Un week-end entre la cathédrale, la Petite France, les canaux, le quartier européen et la gastronomie alsacienne.",
+  "tags": [
+    "Train",
+    "Europe",
+    "Gastronomie"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 1 h 45"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 500 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "TGV"
+    }
+  ],
+  "introduction": "Strasbourg se découvre à pied, entre la cathédrale gothique, les canaux de la Petite France, les maisons à colombages et les institutions européennes. Capitale de l’Alsace et siège du Parlement européen, la ville mêle héritage français, allemand et européen dans un centre compact et très vivant. En deux jours, vous pouvez parcourir la Grande Île, flâner dans la Petite France, visiter la cathédrale, découvrir le quartier européen et goûter la gastronomie alsacienne. L’arrivée à la gare de Strasbourg place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Cathédrale Notre-Dame de Strasbourg",
+        "description": "Chef-d’œuvre gothique avec horloge astronomique, vitraux et vue depuis la plateforme selon les accès."
+      },
+      {
+        "name": "Petite France",
+        "description": "Quartier historique de canaux, maisons à colombages, ponts couverts et ruelles pavées."
+      },
+      {
+        "name": "Grande Île",
+        "description": "Centre historique classé UNESCO, avec places, églises, maisons anciennes et ruelles commerçantes."
+      },
+      {
+        "name": "Quartier européen",
+        "description": "Zone moderne autour du Parlement européen, du Conseil de l’Europe et des institutions internationales."
+      },
+      {
+        "name": "Parc de l’Orangerie",
+        "description": "Grand parc urbain proche du quartier européen, avec jardins, étangs et allées ombragées."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Croisière sur l’Ill",
+        "description": "Découvrir la ville depuis les canaux et les quais, avec vue sur la Petite France et les monuments."
+      },
+      {
+        "name": "Goûter la cuisine alsacienne",
+        "description": "Déguster choucroute, tarte flambée, baeckeoffe ou kougelhopf selon la saison et l’adresse choisie."
+      },
+      {
+        "name": "Visiter le Parlement européen",
+        "description": "Découvrir les institutions européennes lors d’une visite libre ou guidée selon les créneaux disponibles."
+      },
+      {
+        "name": "Flâner dans la Petite France",
+        "description": "Se perdre dans les ruelles, les ponts et les quais du quartier le plus pittoresque de Strasbourg."
+      },
+      {
+        "name": "Voir la cathédrale au coucher du soleil",
+        "description": "Admirer la façade gothique et les vitraux à la lumière du soir, ou monter à la plateforme si les conditions le permettent."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre historique est très compact et se visite bien à pied, entre la Grande Île, la Petite France et les quais."
+      },
+      {
+        "name": "Tram CTS",
+        "description": "Réseau moderne et efficace pour rejoindre le quartier européen, la gare ou les quartiers périphériques."
+      },
+      {
+        "name": "Vélo",
+        "description": "Strasbourg est très cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de tram pour les trajets vers les quartiers moins desservis."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Cathédrale, Grande Île et Petite France",
+      "description": "Une première journée au cœur du centre historique, entre monuments, canaux et ruelles pittoresques.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à la gare de Strasbourg",
+          "description": "Rejoignez le centre historique à pied ou en tram selon votre hébergement. La gare est proche de la Grande Île.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Cathédrale Notre-Dame",
+          "description": "Visitez la cathédrale gothique et son horloge astronomique. Vérifiez les horaires de la plateforme si vous souhaitez monter.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner dans la Grande Île",
+          "description": "Faites une pause dans une winstub ou une adresse de cuisine alsacienne autour de la place de la Cathédrale.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Grande Île",
+          "description": "Parcourez les rues commerçantes, les places et les maisons anciennes du centre historique classé UNESCO.",
+          "type": "leisure"
+        },
+        {
+          "time": "15:30",
+          "title": "Petite France",
+          "description": "Rejoignez la Petite France pour ses canaux, ses maisons à colombages et ses ponts couverts.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:00",
+          "title": "Croisière sur l’Ill",
+          "description": "Embarquez pour une croisière courte afin de voir la ville depuis les canaux et les quais.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner dans la Petite France",
+          "description": "Terminez dans le quartier par un dîner alsacien ou une soirée dans une winstub.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Quartier européen, parcs et gastronomie",
+      "description": "Une seconde journée entre institutions européennes, parcs, musées et gastronomie alsacienne.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Parlement européen",
+          "description": "Rejoignez le quartier européen et visitez le Parlement si les créneaux sont disponibles. La visite est gratuite et ouverte du lundi au samedi, hors jours fériés.",
+          "type": "visit"
+        },
+        {
+          "time": "11:30",
+          "title": "Conseil de l’Europe et quartier européen",
+          "description": "Parcourez les abords des institutions européennes et les espaces modernes du quartier.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans le quartier européen",
+          "description": "Faites une pause dans une adresse de quartier ou près du Parlement.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Parc de l’Orangerie",
+          "description": "Promenez-vous dans le parc, entre jardins, étangs et allées ombragées.",
+          "type": "leisure"
+        },
+        {
+          "time": "15:30",
+          "title": "Musée Alsacien ou Musée d’Art Moderne",
+          "description": "Choisissez un musée selon vos centres d’intérêt, entre patrimoine alsacien et art contemporain.",
+          "type": "visit"
+        },
+        {
+          "time": "17:00",
+          "title": "Retour vers la Petite France",
+          "description": "Revenez vers le centre historique pour une dernière promenade le long des canaux.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner alsacien",
+          "description": "Terminez par une adresse de cuisine alsacienne traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. En décembre, le marché de Noël attire beaucoup de visiteurs : réservez à l’avance si vous voyagez pendant cette période."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Le centre historique se visite principalement à pied. Le tram CTS est pratique pour rejoindre le quartier européen ou la gare. Strasbourg est aussi très cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez les créneaux du Parlement européen si vous souhaitez visiter les institutions. Les musées et les croisières peuvent aussi nécessiter une réservation selon la période."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "La cathédrale Notre-Dame, la Petite France, une croisière sur l’Ill, le Parlement européen et un dîner alsacien dans une winstub."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>La Grande Île</strong> concentre les monuments et les rues commerçantes du centre historique. <strong>La Petite France</strong> est le quartier le plus pittoresque, avec ses canaux et ses maisons à colombages. <strong>Le quartier européen</strong> rassemble les institutions internationales et les espaces modernes. <strong>Krutenau</strong> et <strong>Neustadt</strong> offrent une ambiance plus locale et résidentielle.</p>"
+    },
+    {
+      "id": "europe",
+      "title": "Capitale européenne",
+      "icon": "fa-globe-europe",
+      "content": "<p>Strasbourg est l’une des capitales institutionnelles de l’Europe, avec le Parlement européen, le Conseil de l’Europe et la Cour européenne des droits de l’homme. Le Parlement est ouvert aux visiteurs du lundi au samedi, hors jours fériés, avec une entrée gratuite et des visites libres ou guidées selon les créneaux.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie alsacienne",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine alsacienne mêle influences françaises et allemandes. Goûtez choucroute, tarte flambée, baeckeoffe ou kougelhopf selon la saison. Les winstubs, tavernes traditionnelles, sont les meilleures adresses pour découvrir ces spécialités dans une ambiance chaleureuse.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Cathédrale Notre-Dame",
+      "description": "Chef-d’œuvre gothique dominant la Grande Île, avec horloge astronomique et vitraux.",
+      "type": "landmark",
+      "km_from_paris": 500,
+      "lat": 48.5819,
+      "lon": 7.7513,
+      "best_side": "morning"
+    },
+    {
+      "name": "Petite France",
+      "description": "Quartier de canaux, maisons à colombages et ponts couverts, particulièrement photogénique au coucher du soleil.",
+      "type": "neighborhood",
+      "km_from_paris": 500,
+      "lat": 48.5799,
+      "lon": 7.7455,
+      "best_side": "sunset"
+    },
+    {
+      "name": "Parlement européen",
+      "description": "Bâtiment moderne emblématique du quartier européen, avec architecture contemporaine et espaces ouverts.",
+      "type": "landmark",
+      "km_from_paris": 500,
+      "lat": 48.5853,
+      "lon": 7.7778,
+      "best_side": "afternoon"
+    }
+  ]
+}

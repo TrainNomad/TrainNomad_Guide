@@ -1,0 +1,308 @@
+{
+  "slug": "copenhagen",
+  "name": "Copenhague",
+  "country": "Danemark",
+  "country_code": "DK",
+  "image": "/assets/guides/copenhagen-cover.webp",
+  "hero_image": "/assets/guides/copenhagen-hero.webp",
+  "description": "Capitale danoise de canaux, design, vélos, palais, jardins et vie nordique.",
+  "reading_time": 25,
+  "featured": false,
+  "featured_title": "Copenhague : design et canaux en 3 jours",
+  "featured_subtitle": "Trois jours entre Nyhavn, Tivoli, les palais, les musées, les jardins et les quartiers créatifs.",
+  "tags": [
+    "Train",
+    "Design",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 14 à 16 h"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 1 030 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "Trains de nuit via l’Europe"
+    }
+  ],
+  "introduction": "Copenhague se découvre à pied et à vélo, entre les canaux, les palais, les musées, les jardins et les quartiers créatifs. Capitale du Danemark, la ville mêle héritage royal, design contemporain, culture nordique et gastronomie dans un centre compact et très vivant. En trois jours, vous pouvez visiter Nyhavn, Tivoli, les palais, les musées, les jardins et les quartiers comme Nørrebro ou Vesterbro. L’arrivée à la gare de Copenhagen Central place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Nyhavn",
+        "description": "Quai historique aux maisons colorées, cafés, bateaux et ambiance nordique."
+      },
+      {
+        "name": "Tivoli",
+        "description": "Parc d’attractions historique au cœur de la ville, avec jardins, manèges et restaurants."
+      },
+      {
+        "name": "Palais de Rosenborg",
+        "description": "Palais royal avec collections de la couronne, jardins et vues sur la ville."
+      },
+      {
+        "name": "Musée national du Danemark",
+        "description": "Musée consacré à l’histoire et à la culture danoises, avec collections d’art et d’objets historiques."
+      },
+      {
+        "name": "Jardin botanique",
+        "description": "Grand jardin botanique avec serres, collections végétales et allées ombragées."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Balade à vélo",
+        "description": "Découvrir la ville à vélo, avec pistes, ponts et quartiers vivants."
+      },
+      {
+        "name": "Croisière sur les canaux",
+        "description": "Observer la ville depuis les canaux, entre palais, ponts et quartiers."
+      },
+      {
+        "name": "Visite du palais de Rosenborg",
+        "description": "Découvrir l’histoire royale et les collections de la couronne dans un cadre historique."
+      },
+      {
+        "name": "Soirée dans un quartier vivant",
+        "description": "Découvrir Nørrebro ou Vesterbro pour une ambiance plus locale et créative."
+      },
+      {
+        "name": "Voir Copenhague depuis la tour ronde",
+        "description": "Monter à la tour ronde pour un panorama sur la ville et les toits."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les quartiers historiques, les canaux et les musées."
+      },
+      {
+        "name": "Vélo",
+        "description": "Copenhague est très cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+      },
+      {
+        "name": "Métro",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Bateau",
+        "description": "Pratique pour rejoindre les canaux, les îles ou les quartiers éloignés."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Nyhavn, Tivoli et centre historique",
+      "description": "Une première journée au cœur de Copenhague, entre les canaux, les parcs et les quartiers historiques.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à Copenhagen Central",
+          "description": "Rejoignez votre hébergement ou le centre en métro ou à pied selon votre hébergement. La gare est proche du centre.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Nyhavn",
+          "description": "Commencez par Nyhavn, avec les maisons colorées, les cafés et les bateaux.",
+          "type": "leisure"
+        },
+        {
+          "time": "11:00",
+          "title": "Centre historique",
+          "description": "Parcourez les ruelles, les places et les quartiers historiques du centre.",
+          "type": "leisure"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse de quartier ou près du centre.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Tivoli",
+          "description": "Visitez le parc d’attractions historique, avec jardins, manèges et restaurants. Réservez à l’avance si possible.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:00",
+          "title": "Palais de Rosenborg",
+          "description": "Visitez le palais et les collections de la couronne. Réservez à l’avance.",
+          "type": "visit"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner danois",
+          "description": "Terminez par une adresse danoise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Musées, jardins et canaux",
+      "description": "Une journée entre les musées, les jardins, les canaux et les quartiers créatifs.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Musée national du Danemark",
+          "description": "Visitez le musée pour l’histoire et la culture danoises. Fermé le lundi en hiver.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner près du musée",
+          "description": "Faites une pause dans une adresse de quartier ou près du musée.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Jardin botanique",
+          "description": "Promenez-vous dans le jardin, entre serres, collections végétales et allées ombragées.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Canaux et croisière",
+          "description": "Marchez le long des canaux ou prenez une croisière pour voir la ville depuis l’eau.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Nørrebro ou Vesterbro",
+          "description": "Découvrez ces quartiers créatifs pour leurs cafés, leurs rues et leur ambiance locale.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner danois",
+          "description": "Terminez par une adresse danoise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Palais, tour ronde et panoramas",
+      "description": "Une dernière journée plus souple entre les palais, les musées, les panoramas et les quartiers vivants.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Palais de Christiansborg",
+          "description": "Visitez le palais et ses salles. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "11:30",
+          "title": "Tour ronde",
+          "description": "Montez à la tour ronde pour un panorama sur la ville et les toits.",
+          "type": "visit"
+        },
+        {
+          "time": "13:00",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse de quartier ou près du centre.",
+          "type": "food"
+        },
+        {
+          "time": "14:30",
+          "title": "Canaux et vélo",
+          "description": "Marchez le long des canaux ou prenez un vélo pour une promenade dans les quartiers.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:30",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner danois",
+          "description": "Terminez par une adresse danoise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et le début de l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent froid et sombre, mais les marchés de Noël, les musées et les cafés rendent la ville très atmosphérique."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Copenhague se découvre principalement à pied et à vélo. Le métro est pratique pour les trajets entre quartiers et vers les zones plus éloignées. Un pass transport est le plus simple pour un court séjour."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez Tivoli, le palais de Rosenborg et le palais de Christiansborg à l’avance. Les musées comme le Musée national du Danemark sont fermés le lundi en hiver."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "Nyhavn, Tivoli, le palais de Rosenborg, le Musée national du Danemark, le jardin botanique, les canaux et les quartiers créatifs."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les monuments et les rues commerçantes. <strong>Nørrebro</strong> est le quartier le plus vivant, avec cafés et boutiques. <strong>Vesterbro</strong> est plus alternatif et créatif. <strong>Østerbro</strong> et <strong>Frederiksberg</strong> offrent une ambiance plus résidentielle et élégante.</p>"
+    },
+    {
+      "id": "design",
+      "title": "Design nordique",
+      "icon": "fa-pen-ruler",
+      "content": "<p>Copenhague est une capitale du design. Les musées, les palais, les jardins et les quartiers créatifs constituent les repères majeurs. Les boutiques, les cafés et les ateliers complètent cette immersion dans la culture nordique.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie danoise",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine danoise est marquée par les produits de la mer, les produits du terroir et les pâtisseries. Goûtez smørrebrød, frikadeller, rødgrød ou spécialités danoises selon la saison. Les marchés et les petites adresses de quartier sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Nyhavn",
+      "description": "Quai historique aux maisons colorées, cafés, bateaux et ambiance nordique.",
+      "type": "waterfront",
+      "km_from_paris": 1030,
+      "lat": 55.6797,
+      "lon": 12.5912,
+      "best_side": "morning"
+    },
+    {
+      "name": "Tivoli",
+      "description": "Parc d’attractions historique au cœur de la ville, avec jardins, manèges et restaurants.",
+      "type": "park",
+      "km_from_paris": 1030,
+      "lat": 55.6736,
+      "lon": 12.5681,
+      "best_side": "sunset"
+    },
+    {
+      "name": "Palais de Rosenborg",
+      "description": "Palais royal avec collections de la couronne, jardins et vues sur la ville.",
+      "type": "palace",
+      "km_from_paris": 1030,
+      "lat": 55.6838,
+      "lon": 12.5744,
+      "best_side": "afternoon"
+    }
+  ]
+}

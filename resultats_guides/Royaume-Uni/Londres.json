@@ -1,0 +1,369 @@
+{
+  "slug": "london",
+  "name": "Londres",
+  "country": "Royaume-Uni",
+  "country_code": "GB",
+  "image": "/assets/guides/london-cover.webp",
+  "hero_image": "/assets/guides/london-hero.webp",
+  "description": "Capitale britannique de musées gratuits, parcs royaux, quartiers vivants, architecture et histoire contemporaine.",
+  "reading_time": 30,
+  "featured": false,
+  "featured_title": "Londres : musées, parcs et quartiers en 4 jours",
+  "featured_subtitle": "Quatre jours entre la Tamise, les musées gratuits, les parcs royaux, les quartiers créatifs et les grands monuments britanniques.",
+  "tags": [
+    "Train",
+    "Culture",
+    "Musées"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 2 h 20"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 450 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "Eurostar"
+    }
+  ],
+  "introduction": "Londres se découvre par quartiers, entre la Tamise, les grands parcs, les musées gratuits et les rues où cohabitent architecture victorienne, verre contemporain et vie de quartier. Depuis St Pancras International, le centre est rapidement accessible en métro, bus ou à pied selon votre hébergement. Quatre jours permettent de visiter les grands ensembles — British Museum, Tower of London, Westminster, South Bank, Greenwich — sans sacrifier les pauses dans les parcs, les marchés et les quartiers plus locaux comme Shoreditch, Notting Hill ou Camden. Londres récompense les journées souples : les musées gratuits permettent d’adapter facilement le programme à la météo, à l’énergie et aux envies.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "British Museum",
+        "description": "Musée majeur de l’histoire mondiale, avec collections égyptiennes, grecques, romaines, asiatiques et britanniques."
+      },
+      {
+        "name": "Tower of London",
+        "description": "Ancienne forteresse royale au bord de la Tamise, célèbre pour ses Joyaux de la Couronne et son histoire médiévale."
+      },
+      {
+        "name": "Westminster et Big Ben",
+        "description": "Quartier politique et monumental autour de l’abbaye de Westminster, du Parlement et de la place de Westminster."
+      },
+      {
+        "name": "South Bank",
+        "description": "Rive sud de la Tamise avec le London Eye, le Southbank Centre, la National Theatre et les vues vers Westminster."
+      },
+      {
+        "name": "Greenwich",
+        "description": "Quartier maritime au sud-est de Londres, avec le Royal Observatory, le parc et le National Maritime Museum."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Croisière sur la Tamise",
+        "description": "Observer les grands repères de Londres depuis le fleuve, entre Westminster, South Bank et Greenwich."
+      },
+      {
+        "name": "Marché de Borough",
+        "description": "Découvrir les étals de produits, de street food et de spécialités britanniques et internationales."
+      },
+      {
+        "name": "Promenade dans les parcs royaux",
+        "description": "Se promener dans Hyde Park, St James’s Park ou Regent’s Park selon le quartier de votre journée."
+      },
+      {
+        "name": "Soirée dans un pub",
+        "description": "Terminer la journée dans un pub traditionnel, autour d’une bière, d’un cidre ou d’une cuisine britannique simple."
+      },
+      {
+        "name": "Quartiers créatifs",
+        "description": "Explorer Shoreditch, Camden ou Notting Hill pour leurs façades colorées, leurs marchés et leur ambiance locale."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "Métro (Tube)",
+        "description": "Réseau dense et rapide, idéal pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Bus",
+        "description": "Pratique pour les trajets courts et pour découvrir la ville en surface, notamment sur les grands axes."
+      },
+      {
+        "name": "À pied",
+        "description": "Le centre est très marchable, mais les distances entre quartiers peuvent être importantes : prévoyez de bonnes chaussures."
+      },
+      {
+        "name": "Contactless ou Oyster",
+        "description": "Le plus simple pour les transports : le plafonnement journalier limite automatiquement le coût des trajets."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Westminster, South Bank et Soho",
+      "description": "Une première journée entre les monuments politiques, la Tamise et les rues animées du centre.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à St Pancras International",
+          "description": "Rejoignez votre hébergement ou le centre en métro. Utilisez une carte contactless ou une Oyster card pour les transports.",
+          "type": "transport"
+        },
+        {
+          "time": "10:30",
+          "title": "Abbaye de Westminster",
+          "description": "Visitez l’abbaye si vous avez réservé un créneau. Prévoyez du temps pour les tombeaux royaux, les poètes et l’architecture gothique.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Big Ben et Parlement",
+          "description": "Observez les façades du palais de Westminster et le Big Ben depuis Parliament Square ou les rives de la Tamise.",
+          "type": "leisure"
+        },
+        {
+          "time": "13:00",
+          "title": "Déjeuner à South Bank",
+          "description": "Traversez la Tamise et déjeunez autour de South Bank, entre le London Eye et le Southbank Centre.",
+          "type": "food"
+        },
+        {
+          "time": "14:30",
+          "title": "London Eye et South Bank",
+          "description": "Faites un tour de grande roue si vous le souhaitez, ou marchez le long de la rive sud jusqu’à la National Theatre.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Trafalgar Square et National Gallery",
+          "description": "Rejoignez Trafalgar Square et entrez dans la National Gallery, gratuite pour les collections permanentes.",
+          "type": "visit"
+        },
+        {
+          "time": "18:00",
+          "title": "Soho et Covent Garden",
+          "description": "Flânez dans Soho et Covent Garden, entre rues vivantes, théâtres, cafés et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner à Soho",
+          "description": "Dînez dans Soho ou Covent Garden, avec un large choix de cuisines et d’ambiances.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "British Museum, Bloomsbury et Camden",
+      "description": "Une journée culturelle entre les collections mondiales du British Museum et les quartiers plus alternatifs du nord.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "British Museum",
+          "description": "Arrivez tôt pour profiter des collections gratuites. Ciblez les salles égyptiennes, grecques, romaines et asiatiques selon vos envies.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner à Bloomsbury",
+          "description": "Faites une pause dans Bloomsbury, entre cafés, librairies et petites places.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Russell Square et Bloomsbury",
+          "description": "Promenez-vous dans les squares géorgiens et les rues calmes de Bloomsbury.",
+          "type": "leisure"
+        },
+        {
+          "time": "15:00",
+          "title": "Camden Town",
+          "description": "Rejoignez Camden Town pour ses marchés, ses façades colorées et son ambiance alternative.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:00",
+          "title": "Regent’s Canal et Primrose Hill",
+          "description": "Marchez le long du canal ou montez vers Primrose Hill pour une vue sur les toits de Londres.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:00",
+          "title": "Dîner à Camden ou Soho",
+          "description": "Choisissez une adresse de quartier ou retournez vers le centre pour une soirée plus animée.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Tower of London, Borough et Greenwich",
+      "description": "Une journée orientée vers l’est de Londres, entre forteresse, marchés, fleuve et patrimoine maritime.",
+      "steps": [
+        {
+          "time": "09:00",
+          "title": "Tower of London",
+          "description": "Réservez votre créneau et arrivez tôt pour visiter la forteresse, les Joyaux de la Couronne et les tours historiques.",
+          "type": "visit"
+        },
+        {
+          "time": "11:30",
+          "title": "Tower Bridge",
+          "description": "Traversez le pont ou visitez l’intérieur si vous souhaitez monter dans les passerelles et découvrir la mécanique.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner à Borough Market",
+          "description": "Rejoignez Borough Market pour un déjeuner de street food ou de produits frais, selon l’ambiance recherchée.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Shakespeare’s Globe ou Tate Modern",
+          "description": "Choisissez une visite culturelle sur South Bank ou prolongez la marche le long de la Tamise.",
+          "type": "visit"
+        },
+        {
+          "time": "16:00",
+          "title": "Croisière vers Greenwich",
+          "description": "Embarquez pour une croisière sur la Tamise en direction de Greenwich, avec vue sur les quartiers est de Londres.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:30",
+          "title": "Greenwich",
+          "description": "Découvrez le parc, le Royal Observatory et le méridien de Greenwich, ou le National Maritime Museum selon vos envies.",
+          "type": "visit"
+        },
+        {
+          "time": "20:00",
+          "title": "Dîner à Greenwich",
+          "description": "Dînez dans Greenwich ou revenez vers le centre selon votre énergie et vos préférences.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Parcs, musées et quartiers vivants",
+      "description": "Une dernière journée plus souple entre parcs royaux, musées gratuits et quartiers résidentiels.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Hyde Park ou Kensington Gardens",
+          "description": "Commencez par une promenade dans les parcs royaux, selon votre hébergement et la météo.",
+          "type": "leisure"
+        },
+        {
+          "time": "10:30",
+          "title": "Musée d’histoire naturelle ou Victoria and Albert Museum",
+          "description": "Choisissez l’un des grands musées gratuits de South Kensington selon vos centres d’intérêt.",
+          "type": "visit"
+        },
+        {
+          "time": "12:30",
+          "title": "Déjeuner à South Kensington",
+          "description": "Faites une pause dans le quartier, entre cafés, librairies et petites adresses.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Notting Hill",
+          "description": "Rejoignez Notting Hill pour ses façades colorées, ses rues résidentielles et son ambiance de quartier.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:00",
+          "title": "Portobello Road",
+          "description": "Parcourez Portobello Road et ses marchés, selon le jour et les horaires.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:00",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner londonien",
+          "description": "Choisissez une adresse de quartier ou un pub traditionnel pour terminer le séjour.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et le début de l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est souvent pluvieux, mais les musées gratuits et les pubs permettent de composer un séjour confortable même par temps changeant."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-subway",
+      "content": "Utilisez une carte contactless ou une Oyster card pour les transports. Le plafonnement journalier limite automatiquement le coût des trajets dans les zones choisies. En 2026, le plafond journalier est de 8,90 £ pour les zones 1 et 2, et de 10,50 £ pour les zones 1 à 3."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez la Tower of London, l’abbaye de Westminster et les croisières si vous voyagez pendant une période chargée. Les musées gratuits comme le British Museum, la National Gallery ou le Natural History Museum ne nécessitent pas de réservation pour les collections permanentes."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "Le British Museum, la Tower of London, Westminster, South Bank, Borough Market, Greenwich, un parc royal et une soirée dans un pub traditionnel."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Westminster</strong> concentre les monuments politiques et royaux. <strong>South Bank</strong> offre une ambiance culturelle au bord de la Tamise. <strong>Bloomsbury</strong> est calme et littéraire. <strong>Camden</strong> et <strong>Shoreditch</strong> sont plus alternatifs. <strong>Notting Hill</strong> et <strong>South Kensington</strong> sont plus résidentiels et élégants.</p>"
+    },
+    {
+      "id": "musees",
+      "title": "Musées gratuits",
+      "icon": "fa-landmark",
+      "content": "<p>Londres est l’une des rares capitales où les grands musées nationaux sont gratuits. Le British Museum, la National Gallery, le Natural History Museum et le Victoria and Albert Museum peuvent être visités sans billet pour les collections permanentes. Prévoyez du temps pour les expositions temporaires, souvent payantes.</p>"
+    },
+    {
+      "id": "transports",
+      "title": "Transports et plafonnement",
+      "icon": "fa-subway",
+      "content": "<p>Le système de plafonnement journalier avec contactless ou Oyster est le plus simple pour les visiteurs. Il limite automatiquement le coût des trajets dans les zones choisies, sans avoir à acheter un pass spécifique. Le plafond journalier est de 8,90 £ pour les zones 1 et 2, et de 10,50 £ pour les zones 1 à 3.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Tower Bridge",
+      "description": "Pont emblématique de Londres, avec vue sur la Tamise, la City et les rives est.",
+      "type": "bridge",
+      "km_from_paris": 450,
+      "lat": 51.5055,
+      "lon": -0.0754,
+      "best_side": "sunset"
+    },
+    {
+      "name": "Westminster",
+      "description": "Quartier monumental autour du Big Ben, du Parlement et de l’abbaye de Westminster.",
+      "type": "landmark",
+      "km_from_paris": 450,
+      "lat": 51.5014,
+      "lon": -0.1257,
+      "best_side": "morning"
+    },
+    {
+      "name": "Greenwich",
+      "description": "Quartier maritime avec le Royal Observatory, le parc et les vues sur la Tamise.",
+      "type": "landmark",
+      "km_from_paris": 450,
+      "lat": 51.4769,
+      "lon": -0.0005,
+      "best_side": "afternoon"
+    }
+  ]
+}

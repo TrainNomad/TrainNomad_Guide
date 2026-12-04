@@ -1,0 +1,271 @@
+{
+  "slug": "nantes",
+  "name": "Nantes",
+  "country": "France",
+  "country_code": "FR",
+  "image": "/assets/guides/nantes-cover.webp",
+  "hero_image": "/assets/guides/nantes-hero.webp",
+  "description": "Ville de la Loire entre château, Machines de l’île, arts, jardins et gastronomie ligérienne.",
+  "reading_time": 20,
+  "featured": false,
+  "featured_title": "Nantes : Loire et créativité en 2 jours",
+  "featured_subtitle": "Un week-end entre le château des ducs de Bretagne, les Machines de l’île, les musées, les quais et la gastronomie nantaise.",
+  "tags": [
+    "Train",
+    "Loire",
+    "Culture"
+  ],
+  "quick_facts": [
+    {
+      "icon": "fa-clock",
+      "label": "Depuis Paris",
+      "value": "Environ 2 h 05"
+    },
+    {
+      "icon": "fa-route",
+      "label": "Distance",
+      "value": "Environ 385 km"
+    },
+    {
+      "icon": "fa-train",
+      "label": "Ligne",
+      "value": "TGV"
+    }
+  ],
+  "introduction": "Nantes se découvre à pied, entre le château des ducs de Bretagne, les Machines de l’île, les musées, les quais et les quartiers vivants. Ancienne capitale des ducs de Bretagne, la ville mêle héritage ligérien, culture contemporaine, arts et gastronomie dans un centre compact et très animé. En deux jours, vous pouvez visiter le château, les Machines de l’île, les musées, les quais et les quartiers comme Bouffay ou Graslin. L’arrivée à la gare de Nantes place directement les visiteurs à proximité du centre historique.",
+  "essentials": {
+    "to_see": [
+      {
+        "name": "Château des ducs de Bretagne",
+        "description": "Château historique avec musée, cours, remparts et vues sur la ville."
+      },
+      {
+        "name": "Machines de l’île",
+        "description": "Parc d’attractions artistique avec éléphant mécanique, carrousel et univers imaginaire."
+      },
+      {
+        "name": "Musée d’arts de Nantes",
+        "description": "Musée d’art avec collections de peintures, sculptures et arts anciens et modernes."
+      },
+      {
+        "name": "Quais de la Loire",
+        "description": "Grande promenade au bord du fleuve, entre quais réhabilités, jardins et vues sur la ville."
+      },
+      {
+        "name": "Jardin des plantes",
+        "description": "Grand parc urbain avec serres, collections végétales et allées ombragées."
+      }
+    ],
+    "experiences": [
+      {
+        "name": "Goûter la gastronomie nantaise",
+        "description": "Déguster gâteau nantais, beurre blanc, produits de la mer ou spécialités ligériennes selon la saison."
+      },
+      {
+        "name": "Balade dans les quartiers historiques",
+        "description": "Se promener dans les rues pavées, les places et les quartiers historiques."
+      },
+      {
+        "name": "Visite du château",
+        "description": "Découvrir l’histoire de Nantes et de la Bretagne dans un cadre historique."
+      },
+      {
+        "name": "Soirée dans un bar à vins",
+        "description": "Terminer la journée dans un bar à vins ou un restaurant ligérien."
+      },
+      {
+        "name": "Voir Nantes depuis l’île de Nantes",
+        "description": "Profiter des vues sur la Loire et les quartiers depuis les espaces extérieurs."
+      }
+    ],
+    "mobility": [
+      {
+        "name": "À pied",
+        "description": "Le centre est compact et se visite bien à pied, entre les quartiers historiques, les quais et les musées."
+      },
+      {
+        "name": "Tram",
+        "description": "Réseau moderne et efficace pour les trajets entre quartiers et vers les zones plus éloignées."
+      },
+      {
+        "name": "Vélo",
+        "description": "Nantes est très cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+      },
+      {
+        "name": "Bus",
+        "description": "Complète le réseau de tram pour les trajets vers les quartiers périphériques."
+      }
+    ]
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "title": "Château, centre historique et Machines de l’île",
+      "description": "Une première journée au cœur de Nantes, entre le château, les ruelles historiques et les Machines de l’île.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Arrivée à la gare de Nantes",
+          "description": "Rejoignez le centre historique à pied ou en tram selon votre hébergement. La gare est proche du centre.",
+          "type": "transport"
+        },
+        {
+          "time": "10:00",
+          "title": "Château des ducs de Bretagne",
+          "description": "Visitez le château et son musée. Réservez à l’avance si possible.",
+          "type": "visit"
+        },
+        {
+          "time": "12:00",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse de quartier ou près du château.",
+          "type": "food"
+        },
+        {
+          "time": "14:00",
+          "title": "Bouffay et centre historique",
+          "description": "Parcourez les rues pavées, les places et les quartiers historiques du centre.",
+          "type": "leisure"
+        },
+        {
+          "time": "15:30",
+          "title": "Machines de l’île",
+          "description": "Rejoignez les Machines de l’île pour les attractions artistiques et les vues sur la Loire.",
+          "type": "leisure"
+        },
+        {
+          "time": "17:30",
+          "title": "Quais de la Loire",
+          "description": "Marchez le long des quais, entre jardins, ponts et vues sur la ville.",
+          "type": "leisure"
+        },
+        {
+          "time": "19:30",
+          "title": "Dîner nantais",
+          "description": "Terminez par une adresse nantaise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Musées, jardins et quartiers vivants",
+      "description": "Une seconde journée entre les musées, les jardins, les quartiers vivants et la gastronomie nantaise.",
+      "steps": [
+        {
+          "time": "09:30",
+          "title": "Musée d’arts de Nantes",
+          "description": "Visitez le musée pour les collections d’art anciennes et modernes.",
+          "type": "visit"
+        },
+        {
+          "time": "11:30",
+          "title": "Jardin des plantes",
+          "description": "Promenez-vous dans le jardin, entre serres, collections végétales et allées ombragées.",
+          "type": "leisure"
+        },
+        {
+          "time": "13:00",
+          "title": "Déjeuner dans le centre",
+          "description": "Faites une pause dans une adresse de quartier ou près du centre.",
+          "type": "food"
+        },
+        {
+          "time": "14:30",
+          "title": "Graslin et théâtre",
+          "description": "Flânez dans le quartier de Graslin, entre rues élégantes, cafés et petites adresses.",
+          "type": "leisure"
+        },
+        {
+          "time": "16:30",
+          "title": "Île de Versailles",
+          "description": "Rejoignez l’île de Versailles pour une promenade au bord de l’Erdre.",
+          "type": "leisure"
+        },
+        {
+          "time": "18:30",
+          "title": "Retour vers le centre",
+          "description": "Revenez vers le centre pour une dernière promenade ou un verre dans un quartier animé.",
+          "type": "leisure"
+        },
+        {
+          "time": "20:00",
+          "title": "Dernier dîner nantais",
+          "description": "Terminez par une adresse nantaise traditionnelle ou contemporaine.",
+          "type": "food"
+        }
+      ]
+    }
+  ],
+  "practical": [
+    {
+      "title": "Meilleure période",
+      "icon": "fa-calendar",
+      "content": "Le printemps et l’automne sont particulièrement agréables pour marcher. L’été est animé mais plus fréquenté. L’hiver est doux et lumineux, avec moins de foule, mais certains musées ont des horaires réduits."
+    },
+    {
+      "title": "Se déplacer",
+      "icon": "fa-train",
+      "content": "Nantes se découvre principalement à pied. Le tram est pratique pour les trajets entre quartiers et vers les zones plus éloignées. Nantes est aussi très cyclable, avec de nombreuses pistes et stations de vélo en libre-service."
+    },
+    {
+      "title": "Réserver à l’avance",
+      "icon": "fa-ticket",
+      "content": "Réservez le château des ducs de Bretagne et les visites guidées à l’avance. Les musées comme le Musée d’arts de Nantes peuvent nécessiter une réservation selon la période."
+    },
+    {
+      "title": "À ne pas manquer",
+      "icon": "fa-star",
+      "content": "Le château des ducs de Bretagne, les Machines de l’île, le Musée d’arts de Nantes, les quais de la Loire, le jardin des plantes et une adresse nantaise."
+    }
+  ],
+  "sections": [
+    {
+      "id": "quartiers",
+      "title": "Quartiers à explorer",
+      "icon": "fa-map-location-dot",
+      "content": "<p><strong>Le centre historique</strong> concentre les monuments et les rues commerçantes. <strong>Bouffay</strong> est le quartier le plus vivant, avec cafés et boutiques. <strong>Graslin</strong> est élégant et animé. <strong>L’île de Nantes</strong> est plus contemporain et artistique.</p>"
+    },
+    {
+      "id": "loire",
+      "title": "Loire et créativité",
+      "icon": "fa-water",
+      "content": "<p>Nantes est une ville de la Loire. Le château des ducs de Bretagne, les Machines de l’île, les musées et les quais constituent les repères majeurs. Les arts, la culture contemporaine et la gastronomie ligérienne complètent cette immersion dans la culture nantaise.</p>"
+    },
+    {
+      "id": "gastronomie",
+      "title": "Gastronomie nantaise",
+      "icon": "fa-utensils",
+      "content": "<p>La cuisine nantaise est marquée par les produits de la mer, du terroir et du vin. Goûtez gâteau nantais, beurre blanc, produits de la mer ou spécialités ligériennes selon la saison. Les marchés et les petites adresses de quartier sont les meilleurs endroits pour découvrir ces spécialités.</p>"
+    }
+  ],
+  "photo_spots": [
+    {
+      "name": "Château des ducs de Bretagne",
+      "description": "Château historique avec musée, cours, remparts et vues sur la ville.",
+      "type": "castle",
+      "km_from_paris": 385,
+      "lat": 47.2168,
+      "lon": -1.5536,
+      "best_side": "morning"
+    },
+    {
+      "name": "Machines de l’île",
+      "description": "Parc d’attractions artistique avec éléphant mécanique, carrousel et univers imaginaire.",
+      "type": "attraction",
+      "km_from_paris": 385,
+      "lat": 47.2044,
+      "lon": -1.5656,
+      "best_side": "afternoon"
+    },
+    {
+      "name": "Quais de la Loire",
+      "description": "Grande promenade au bord du fleuve, avec jardins, ponts et vues sur la ville.",
+      "type": "waterfront",
+      "km_from_paris": 385,
+      "lat": 47.2072,
+      "lon": -1.5586,
+      "best_side": "sunset"
+    }
+  ]
+}
